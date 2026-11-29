@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "verifiedAt": "2026-10-15",
-  "generatedAt": "2026-11-29T02:14:37.245Z",
+  "generatedAt": "2026-11-29T17:57:51.898Z",
   "status": "curated_schedule",
   "discoveryStatus": "ok",
   "curationNote": "Registros selecionados manualmente a partir de páginas e editais da banca Cebraspe, consultados em 15/10/2026. Alterações posteriores exigem nova verificação.",
@@ -99,6 +99,20 @@
       "source": "https://aguaslindasdegoias.go.gov.br"
     },
     {
+      "id": "lead-c6fd80b7924e3c43",
+      "title": "TRIBUNAL DE CONTAS DO ESTADO DO MARANHÃO (TCE/MA) CONCURSO PÚBLICO PARA O PROVIMENTO DE VAGAS EM CARGOS DE NÍVEL SUPERIOR E D - UnB",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSFh6a2RPUExpWlY2X0xzQzI2eDJiQnB1LXVqcXZGYUltZVlMODNOaGpRZjNEbWZ0c1F1RllpZ1QxY3U4bTZSSi1zTFhBR0xHdks5dl9DQzdWamtXelBIYTNtLXFFcEtyczhsbk5CWXVRel9GZV92YWltakRUSzRYNG0tLUwzZVlmZmpyVUZ4UDloWks4TXp0cHp4b1U4T21DMjhDeWhRNWdwNVZNV3dOVGczZjVPaWx4LUdIT3ZmWkVWV28?oc=5",
+      "published": "2026-11-27",
+      "source": "https://cdn.cebraspe.org.br"
+    },
+    {
+      "id": "lead-084968cadeebdd84",
+      "title": "TRIBUNAL DE CONTAS DA UNIÃO CONCURSO PÚBLICO PARA O PROVIMENTO DE VAGAS E A FORMAÇÃO DE CADASTRO DE RESERVA PARA O CARGO DE - UnB",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbS0ySldnZ3lCUmFUS3Bla21RTExPQzBCaFRocmlIQk9iVzZwVWZ6MnJkMUtOTWN1VHVwUExVUHkyQ1ptUTg5ZXFGOFFiNHk3YW1GdjdCYWxhV042c3VObmhxLTFlOUc4MVBYaDBCaWN5LWlFU08wU1lxdFNscDlrQUQyLTVQSG5BUG9FQ2t6ZUVKbWNIQ3g4LTBERDFBakRkd3NlaWYzUVo2WWt2V1RBbEZiZzdBWnVsa3huenNKOWp4RTE4VGc?oc=5",
+      "published": "2026-11-27",
+      "source": "https://cdn.cebraspe.org.br"
+    },
+    {
       "id": "lead-e1d227e004f9cd6c",
       "title": "Manausprev orienta 18,9 mil inscritos no concurso a consultar locais de prova - Prefeitura de Manaus",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPejM5RmRlZk5qckRQWTh5RkpoNTRyTWltNV8yOGhNWHBhc0M0S0hfLU5vMENES01pYXVtTWZuWnFVaTZYTEhTSnJ5RnZhTkhWVEtuNDdST256YkRPTk1vOE9Kb293RTZiU3k0UEVnd1F1S0MzTGhkMy10eUJfVFJCclh1aDczZw?oc=5",
@@ -106,18 +120,46 @@
       "source": "https://www.manaus.am.gov.br"
     },
     {
-      "id": "lead-70c870bcf30365a2",
-      "title": "PREFEITURA DE SOORETAMA-ES SECRETARIA MUNICIPAL DE EDUCAÇÃO EDITAL Nº 17 DE 27 DE NOVEMBRO DE 2026 EXTENSÃO DE CARGA HORÁRI - PREFEITURA MUNICIPAL DE SOORETAMA - ES",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05NXNQUldGcHVWcFRMSEpSR0R5dTRxYmR1cW5nTGM2UzBhLWJ2aUc5aTZZTlp6aDlYQ0ZoZ1Q2U2h5YTNYd1RQX2MwYWxob05rOTdOQVRLZ2pibU5QVHhaOE42TERua3JyYmxoOEZWVTU?oc=5",
-      "published": "2026-11-27",
-      "source": "https://sooretama.es.gov.br"
-    },
-    {
       "id": "lead-681a713999da8790",
       "title": "Concurso Publico 01/2026 - - Braço do Trombudo",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE04R0EyaENmVEs0QXlYS2VYc3JOMU9LZm9CQUNnbUJxTDdzV0hOWm15eV95NDkzUE9KTmZIN1RyMWZ6THhmVF9tWnhLTUlWQXQxMnR3M2FscU1tN2taOTdVS1BPXzFGVklKdkc1Z2ExRTcxaFdxQWJz?oc=5",
       "published": "2026-11-27",
       "source": "https://bracodotrombudo.sc.gov.br"
+    },
+    {
+      "id": "lead-f59b323c310beeea",
+      "title": "Edital DP- 4/321/26 – Concurso para Aluno-Soldado PM - Polícia Militar do Estado de São Paulo",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxON1FrcUl3Y09hUm5yaWxuS0NzaHBGLXZhaGhDTWNxM2hCZS10TjN2SzRlNGNJQi1yQmNjQkN3N2g2V3dUNWJWMDdRUHI5NzVtRzV2MDhVLWxtRWwzZHB5LW9pWkJiaE5nLVFVNzk2R3g4cEZ6b2JkSk9obUszLUFnNmZOUFdsaHRQNVpVaHlaNHhISVJfZ3pBNEtDNmxlcTJCV2VVMUJR?oc=5",
+      "published": "2026-11-27",
+      "source": "https://concursos.policiamilitar.sp.gov.br"
+    },
+    {
+      "id": "lead-c4bb8a147aa7e8ae",
+      "title": "Notícia - Prefeitura de Taquarituba abre novo Concurso Público com salários de até R$ 22,5 mil - Prefeitura Municipal de Taquarituba",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbkJIZzdEc21rOXBJaGp5RE1ZVUhKcmlPUnpmQlFneGZiZzFQQnRXT2pqTVVYM05TVWdDNkc5b2hkNFV4NEdPdGJ6Wkx6Sk5ZbE5iUlI1Rk1XbFlHekwwRXJ4WHJka18zM2RLUlpvUUtQUW96Rjd0cTZ1TDRGU1l0TzZ5RDBGU0tnS0xWNnlicTktZ0EyLUs5aVFNODV3TzFYQkN2WTVES1pPRkxaUUVVa0JKcVV5bHV6R2dteVZod1lpVjc1YmwwU1N3?oc=5",
+      "published": "2026-11-27",
+      "source": "https://www.taquarituba.sp.gov.br"
+    },
+    {
+      "id": "lead-d18ce20729fb99b8",
+      "title": "MUNICÍPIO DE PEDRAS GRANDES – CONCURSO PÚBLICO - Prefeitura de Pedras Grandes",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOHRsaXhYQXlUaEdvMHZLVjdZN0lpaG9wOTFqTmliRWlBelRoMUotVExWQ19rNHU4ZUl0cHotODZ2cks4UXF0YmQ3ZWNnbmN0c3hiOU9LTWpibGVPT3RMOURRZUFOVWphNjZEZ0VRa25CbTBvUmtldWlsRGlDT1Z5Ylc5Vnk0T3l6Ylo2YXFXNA?oc=5",
+      "published": "2026-11-27",
+      "source": "https://pedrasgrandes.sc.gov.br"
+    },
+    {
+      "id": "lead-9ef1069930637ed4",
+      "title": "Concursos Públicos - Prefeitura Municipal de Ararendá",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wYUNGaUZ1cUZqSFRxUnh6Skpad29fM0ZXb0VyV0I0TVRmeF9PdUJIbWtJQ3EzTE5GeEsxcHVCdWJwUzEtLTBOY01sbmlmeHdHQVlrNHk0alRjX0hya3lJdEFSdElSdm1BbXc?oc=5",
+      "published": "2026-11-27",
+      "source": "https://ararenda.ce.gov.br"
+    },
+    {
+      "id": "lead-70c870bcf30365a2",
+      "title": "PREFEITURA DE SOORETAMA-ES SECRETARIA MUNICIPAL DE EDUCAÇÃO EDITAL Nº 17 DE 27 DE NOVEMBRO DE 2026 EXTENSÃO DE CARGA HORÁRI - PREFEITURA MUNICIPAL DE SOORETAMA - ES",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05NXNQUldGcHVWcFRMSEpSR0R5dTRxYmR1cW5nTGM2UzBhLWJ2aUc5aTZZTlp6aDlYQ0ZoZ1Q2U2h5YTNYd1RQX2MwYWxob05rOTdOQVRLZ2pibU5QVHhaOE42TERua3JyYmxoOEZWVTU?oc=5",
+      "published": "2026-11-27",
+      "source": "https://sooretama.es.gov.br"
     },
     {
       "id": "lead-c1a0e88c2cf30ea4",
@@ -141,9 +183,9 @@
       "source": "https://cdn.cebraspe.org.br"
     },
     {
-      "id": "lead-9c2b3dedb8ac73dd",
+      "id": "lead-2d295c67429ab46f",
       "title": "SECRETARIA DE ESTADO DA ADMINISTRAÇÃO DO MARANHÃO (SEAD/MA) POLÍCIA CIVIL DO MARANHÃO (PCMA) CONCURSO PÚBLICO PARA O PROVI - UnB",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNXzQyNUhLQ1VxNTZKQ29rbTB5aTNwbVhTTk83S0pqYXZELTJCZ091NjJLRTBTT09hS3VNNGdjVnZoNlFJYm93U0R0UUg2Z0FQYmNpcFpZVVhqWERid3VTdURxejFFSnJ6Vk9IOTdZNnBxcFE5MWZFMkczOVdyWjc4RGVScTBpcDVpV0JkYXhRdi1fN0VtY25fNHN0Y01OdTF4TXRrVXBIWE1QSE1YNHFxM1NQUEhGNjJSazI1T2dDSF94WjdmQWlCc1E4SWd2UQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdFJ3Y0pIMDhIdnh2WG4yNFNnZE1zNDM2cDJMWE1hRGZaeUJHM1gwOENlNnVxQWpKdkNLR1dzV2Z4RGNNWnNqY0I2Z0h4MThoeHNhZ3EwVGh0VUJOaVU5VmxPN3NoRGFBbDd2MjhMN0VleEljb0NFek5HT2JiWDdvNzZtS0JrUUhmcGV0X2JXQmY1M1JVNEY2TDZBWXdjR2ljeVJFUGd2dnlYaWxGejZCREljVUZqUWR1cHR3QUcwaWM3RDN5Z1ZxdFZrb0tjZw?oc=5",
       "published": "2026-11-26",
       "source": "https://cdn.cebraspe.org.br"
     },
@@ -153,48 +195,6 @@
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTmtiVmRzTU9COG1Lc2lYelVTeVM4cFRMbkdhRGk0MFk2M1F2bTlBRHQxXzRWY2ZwbklTWEpnQ1haWTNPT3hFRXhhZGtzNFFidll0UjJPT1NNbmhXbGE4TjlnRDA5VXNabmk0X01EUThGWGI2U0UzRjhiazVZR1lKTHJkZVUyMVFGY19TUEtYVFdxbzU0eUstdFZsMFRXNVFuaHQ4THJXU0ozNmNKclprZjM4dkU3XzVnb2JTWFhiTWJKYzNuaUE?oc=5",
       "published": "2026-11-26",
       "source": "https://cdn.cebraspe.org.br"
-    },
-    {
-      "id": "lead-34115f62c71acd6b",
-      "title": "Educação de SP abre inscrições para concurso com 5.000 vagas de professores nesta quinta-feira (26) - agenciasp.sp.gov.br",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZbWdqZ3JwVEZRbVlHaF9vb0lsMzZBNHFYbW1mVTIzN28yMndDaFhDT3l6S3pLaUM3cTVTZ1QxNG5IV1RUbDRNRVljX05TZ2V4b3ltVVhoZzQwV1NtLVN5X0ZzdUctMnlNSVZDdGs1OHF6bmZTZTdr?oc=5",
-      "published": "2026-11-26",
-      "source": "https://www.agenciasp.sp.gov.br"
-    },
-    {
-      "id": "lead-3588374ba62b1ed9",
-      "title": "Concurso Público Unificado nº 001/2026 - riobranco.mt.gov.br",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWGI3aDRPcG5tMDlTbjFSTXBrN0JFS0ZvRUlVRENISmxPMFY2RjhXRXRxSFpHSGt1bWszZHd0bUZqSFppWUZCV0RsT2oxbmcybTFRQl83MmkyTEZjbGg3NGZDYXNyN3NNb0ZRZkp2UDZhd20tSU4xNlpnMjlMWEs3MENNVVAzamlEejdOc2gtTGFtb3NET29TcWdZeFVtSEdXQkh5U1hwcUt1cXk1enhqNndPaGlYNmFZMW52Q21ONVg1RVVrejAyZ21BMFNoaThSZXZsMVlDVGtJWDNTREFmbE5fUHg?oc=5",
-      "published": "2026-11-26",
-      "source": "https://riobranco.mt.gov.br"
-    },
-    {
-      "id": "lead-b43910f326682b18",
-      "title": "Coren-SP abre inscrições para concurso público com vagas para enfermeiros - Coren-SP",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSzJBU0wwUkhNRW5RSmpQemRhUF9lb2ZmWThJZEFxOGc1amx5Ym1lVUNaWncwSTlubnEwSUlSaUZnMTVqcHZZcWN1SVFob3JGN3AzU0FoZG54U0tZc2Z1R29peG90andJc012T0ZwZkwwbURQb2o2MU1WcVhoTlN0RTVRT2x1dTg5MFVYdEVweHJ3STVsVDNfZmJzWWYtVkZnR05DdnNCQjQ2QWNLUzg4bi1XRVc?oc=5",
-      "published": "2026-11-26",
-      "source": "https://portal.coren-sp.gov.br"
-    },
-    {
-      "id": "lead-2d295c67429ab46f",
-      "title": "SECRETARIA DE ESTADO DA ADMINISTRAÇÃO DO MARANHÃO (SEAD/MA) POLÍCIA CIVIL DO MARANHÃO (PCMA) CONCURSO PÚBLICO PARA O PROVI - UnB",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdFJ3Y0pIMDhIdnh2WG4yNFNnZE1zNDM2cDJMWE1hRGZaeUJHM1gwOENlNnVxQWpKdkNLR1dzV2Z4RGNNWnNqY0I2Z0h4MThoeHNhZ3EwVGh0VUJOaVU5VmxPN3NoRGFBbDd2MjhMN0VleEljb0NFek5HT2JiWDdvNzZtS0JrUUhmcGV0X2JXQmY1M1JVNEY2TDZBWXdjR2ljeVJFUGd2dnlYaWxGejZCREljVUZqUWR1cHR3QUcwaWM3RDN5Z1ZxdFZrb0tjZw?oc=5",
-      "published": "2026-11-26",
-      "source": "https://cdn.cebraspe.org.br"
-    },
-    {
-      "id": "lead-328b22eb11b50c5d",
-      "title": "Concurso Público nº 001/2026: Prefeitura de Iepê abre inscrições - Prefeitura de Iepê",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVXNPa2lZT3V6Q19BaHNPM3RpUzUtYjVBdFJTNTczcmR1Y0UwNjZTeHZDQVZhWFA1WHhpclExSGxjZkdsVjlVQ0dBR0JEckxqSXJrNzZRSUZad2w4QXgzQVE1M3RWQ0hTVnR6cC1aRzFpa0pQbEctS3k2LWtsNjlvTWY2TUx6bDJsejdwZUFwSWg3YkFWU2R3dDRPRUNaRlNjM3RjZXdwUjEwT3pTOVF4aXdFWURnQQ?oc=5",
-      "published": "2026-11-26",
-      "source": "https://www.iepe.sp.gov.br"
-    },
-    {
-      "id": "lead-b9f155ff2704e8b7",
-      "title": "Concurso Público do Cofen Oferece Oportunidades para 13 Cargos de Nível Superior - Biblioteca Virtual de Enfermagem - Cofen",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU01WY0NXYXlsM2NaWXpIZEtWdWhRS09EcDVfeVdnaUlxUFZ0ekF6TE1CTmxSdXI5eTh4b3J6eTF5Vl91OFNzOEg0aV9LNXlNZlBfTG1DZmExNmM4d2l3dlU5aUliMS1CQXJPczlEWUk3dllYOHB0V3NpYlAxSTlZUmxfVmZrdlprdnBrSTlNaVNaZG81cDZKZ0RTQlZ5MXZMdWdrbENwSGtqMzZTRUlCNlVUbw?oc=5",
-      "published": "2026-11-26",
-      "source": "https://biblioteca.cofen.gov.br"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "product": "Painel de Oportunidades de Emprego",
   "engine": "QA Integridade 1.0",
-  "generatedAt": "2026-11-29T02:14:37.902Z",
+  "generatedAt": "2026-11-29T17:57:52.558Z",
   "status": "passed_with_warnings",
   "summary": "Integridade estrutural aprovada com 3 alerta(s) para revisão.",
   "totals": {
@@ -12,7 +12,7 @@
     "warnings": 3
   },
   "metrics": {
-    "jobReferences": 14,
+    "jobReferences": 20,
     "contestRecords": 5,
     "contestsInRegistrationPeriod": 0,
     "contestsWithExpiredDeadline": 5,
@@ -164,7 +164,7 @@
   "warnings": [
     {
       "code": "CONTEST_CURATED_STALE",
-      "message": "A curadoria de concursos foi conferida há 44 dias. É necessária revisão humana de editais, retificações, suspensões e cancelamentos."
+      "message": "A curadoria de concursos foi conferida há 45 dias. É necessária revisão humana de editais, retificações, suspensões e cancelamentos."
     },
     {
       "code": "NO_CONTESTS_IN_PERIOD",
