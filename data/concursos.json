@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "verifiedAt": "2026-10-15",
-  "generatedAt": "2026-11-28T17:38:38.811Z",
+  "generatedAt": "2026-11-29T02:14:37.245Z",
   "status": "curated_schedule",
   "discoveryStatus": "ok",
   "curationNote": "Registros selecionados manualmente a partir de páginas e editais da banca Cebraspe, consultados em 15/10/2026. Alterações posteriores exigem nova verificação.",
@@ -92,11 +92,32 @@
       "source": "https://cdn.cebraspe.org.br"
     },
     {
+      "id": "lead-59794e2362dc5160",
+      "title": "Edital 1384623 SEI 01101.0014155/2026-78 / pg. 1 - Prefeitura Municipal de Águas Lindas de Goiás",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX2ZjY1kzbWhZcF9wNVhsM3ltcEJ6Z2x4cElaUHU1RzZ4U1NlVnpnRmxsRVh3aHlER0djQkJkdVIzSE1pT2tDU1RRdGdpYmZaOFRfLUdVRXc2bWdIcF9hMHQzck9DN2N3N3JEY21LN1BxcFM5ZDF6NlQ2TWQwR1FKUElncWZXNjBlS05WQ0ZpbTJJS1pkbV9MZVU3M3BEc2hhMWcxWjVlQkFHcTJxU0Y0?oc=5",
+      "published": "2026-11-28",
+      "source": "https://aguaslindasdegoias.go.gov.br"
+    },
+    {
       "id": "lead-e1d227e004f9cd6c",
       "title": "Manausprev orienta 18,9 mil inscritos no concurso a consultar locais de prova - Prefeitura de Manaus",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPejM5RmRlZk5qckRQWTh5RkpoNTRyTWltNV8yOGhNWHBhc0M0S0hfLU5vMENES01pYXVtTWZuWnFVaTZYTEhTSnJ5RnZhTkhWVEtuNDdST256YkRPTk1vOE9Kb293RTZiU3k0UEVnd1F1S0MzTGhkMy10eUJfVFJCclh1aDczZw?oc=5",
       "published": "2026-11-27",
       "source": "https://www.manaus.am.gov.br"
+    },
+    {
+      "id": "lead-70c870bcf30365a2",
+      "title": "PREFEITURA DE SOORETAMA-ES SECRETARIA MUNICIPAL DE EDUCAÇÃO EDITAL Nº 17 DE 27 DE NOVEMBRO DE 2026 EXTENSÃO DE CARGA HORÁRI - PREFEITURA MUNICIPAL DE SOORETAMA - ES",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05NXNQUldGcHVWcFRMSEpSR0R5dTRxYmR1cW5nTGM2UzBhLWJ2aUc5aTZZTlp6aDlYQ0ZoZ1Q2U2h5YTNYd1RQX2MwYWxob05rOTdOQVRLZ2pibU5QVHhaOE42TERua3JyYmxoOEZWVTU?oc=5",
+      "published": "2026-11-27",
+      "source": "https://sooretama.es.gov.br"
+    },
+    {
+      "id": "lead-681a713999da8790",
+      "title": "Concurso Publico 01/2026 - - Braço do Trombudo",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE04R0EyaENmVEs0QXlYS2VYc3JOMU9LZm9CQUNnbUJxTDdzV0hOWm15eV95NDkzUE9KTmZIN1RyMWZ6THhmVF9tWnhLTUlWQXQxMnR3M2FscU1tN2taOTdVS1BPXzFGVklKdkc1Z2ExRTcxaFdxQWJz?oc=5",
+      "published": "2026-11-27",
+      "source": "https://bracodotrombudo.sc.gov.br"
     },
     {
       "id": "lead-c1a0e88c2cf30ea4",
@@ -113,16 +134,23 @@
       "source": "https://pmspa.rj.gov.br"
     },
     {
-      "id": "lead-2d295c67429ab46f",
-      "title": "SECRETARIA DE ESTADO DA ADMINISTRAÇÃO DO MARANHÃO (SEAD/MA) POLÍCIA CIVIL DO MARANHÃO (PCMA) CONCURSO PÚBLICO PARA O PROVI - UnB",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdFJ3Y0pIMDhIdnh2WG4yNFNnZE1zNDM2cDJMWE1hRGZaeUJHM1gwOENlNnVxQWpKdkNLR1dzV2Z4RGNNWnNqY0I2Z0h4MThoeHNhZ3EwVGh0VUJOaVU5VmxPN3NoRGFBbDd2MjhMN0VleEljb0NFek5HT2JiWDdvNzZtS0JrUUhmcGV0X2JXQmY1M1JVNEY2TDZBWXdjR2ljeVJFUGd2dnlYaWxGejZCREljVUZqUWR1cHR3QUcwaWM3RDN5Z1ZxdFZrb0tjZw?oc=5",
+      "id": "lead-e326df840fcafb6c",
+      "title": "CONCURSO PÚBLICO DE PROVASE TÍTULOS PARAOUTORGA DE DELEGAÇÕES DE NOTASE DE REGISTRO DO FORO EXTRAJUDICIAL DO ESTADODE MATOGR - UnB",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRDNQV2lhV19UTnhiSHRIVHo2X0ZjOGxud1VBNDdSaTQtWHFwck5kWWNfbVZTWXB5UFRrcjJJTldKbzg1TWZZT0c4bnk1SUZTOHJLVUhvTGZtRmVSbzFWRm9wZndGdjFaUzVXbGppdmV2ODgyUjJHZmZjd0V2NHJGUHBnZWlHMFBFd0hzLW9CWU5kT3pVV2p3b0o1WnlhRzRFSU5xUGdrcWU0ZkFoZXRLZ1FuSlFBWlZVd2ZqbVlndzFGZ3F2RWxwVDNlTUVrdw?oc=5",
       "published": "2026-11-26",
       "source": "https://cdn.cebraspe.org.br"
     },
     {
-      "id": "lead-e326df840fcafb6c",
-      "title": "CONCURSO PÚBLICO DE PROVASE TÍTULOS PARAOUTORGA DE DELEGAÇÕES DE NOTASE DE REGISTRO DO FORO EXTRAJUDICIAL DO ESTADODE MATOGR - UnB",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRDNQV2lhV19UTnhiSHRIVHo2X0ZjOGxud1VBNDdSaTQtWHFwck5kWWNfbVZTWXB5UFRrcjJJTldKbzg1TWZZT0c4bnk1SUZTOHJLVUhvTGZtRmVSbzFWRm9wZndGdjFaUzVXbGppdmV2ODgyUjJHZmZjd0V2NHJGUHBnZWlHMFBFd0hzLW9CWU5kT3pVV2p3b0o1WnlhRzRFSU5xUGdrcWU0ZkFoZXRLZ1FuSlFBWlZVd2ZqbVlndzFGZ3F2RWxwVDNlTUVrdw?oc=5",
+      "id": "lead-9c2b3dedb8ac73dd",
+      "title": "SECRETARIA DE ESTADO DA ADMINISTRAÇÃO DO MARANHÃO (SEAD/MA) POLÍCIA CIVIL DO MARANHÃO (PCMA) CONCURSO PÚBLICO PARA O PROVI - UnB",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNXzQyNUhLQ1VxNTZKQ29rbTB5aTNwbVhTTk83S0pqYXZELTJCZ091NjJLRTBTT09hS3VNNGdjVnZoNlFJYm93U0R0UUg2Z0FQYmNpcFpZVVhqWERid3VTdURxejFFSnJ6Vk9IOTdZNnBxcFE5MWZFMkczOVdyWjc4RGVScTBpcDVpV0JkYXhRdi1fN0VtY25fNHN0Y01OdTF4TXRrVXBIWE1QSE1YNHFxM1NQUEhGNjJSazI1T2dDSF94WjdmQWlCc1E4SWd2UQ?oc=5",
+      "published": "2026-11-26",
+      "source": "https://cdn.cebraspe.org.br"
+    },
+    {
+      "id": "lead-04120bcafe5c440c",
+      "title": "CONTROLADORIA-GERAL DA UNIÃO (CGU) CONCURSO PÚBLICO PARA O PROVIMENTO DE VAGAS E A FORMAÇÃO DE CADASTRO DE RESERVA EM CARGOS - UnB",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTmtiVmRzTU9COG1Lc2lYelVTeVM4cFRMbkdhRGk0MFk2M1F2bTlBRHQxXzRWY2ZwbklTWEpnQ1haWTNPT3hFRXhhZGtzNFFidll0UjJPT1NNbmhXbGE4TjlnRDA5VXNabmk0X01EUThGWGI2U0UzRjhiazVZR1lKTHJkZVUyMVFGY19TUEtYVFdxbzU0eUstdFZsMFRXNVFuaHQ4THJXU0ozNmNKclprZjM4dkU3XzVnb2JTWFhiTWJKYzNuaUE?oc=5",
       "published": "2026-11-26",
       "source": "https://cdn.cebraspe.org.br"
     },
@@ -148,9 +176,9 @@
       "source": "https://portal.coren-sp.gov.br"
     },
     {
-      "id": "lead-9c2b3dedb8ac73dd",
+      "id": "lead-2d295c67429ab46f",
       "title": "SECRETARIA DE ESTADO DA ADMINISTRAÇÃO DO MARANHÃO (SEAD/MA) POLÍCIA CIVIL DO MARANHÃO (PCMA) CONCURSO PÚBLICO PARA O PROVI - UnB",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNXzQyNUhLQ1VxNTZKQ29rbTB5aTNwbVhTTk83S0pqYXZELTJCZ091NjJLRTBTT09hS3VNNGdjVnZoNlFJYm93U0R0UUg2Z0FQYmNpcFpZVVhqWERid3VTdURxejFFSnJ6Vk9IOTdZNnBxcFE5MWZFMkczOVdyWjc4RGVScTBpcDVpV0JkYXhRdi1fN0VtY25fNHN0Y01OdTF4TXRrVXBIWE1QSE1YNHFxM1NQUEhGNjJSazI1T2dDSF94WjdmQWlCc1E4SWd2UQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdFJ3Y0pIMDhIdnh2WG4yNFNnZE1zNDM2cDJMWE1hRGZaeUJHM1gwOENlNnVxQWpKdkNLR1dzV2Z4RGNNWnNqY0I2Z0h4MThoeHNhZ3EwVGh0VUJOaVU5VmxPN3NoRGFBbDd2MjhMN0VleEljb0NFek5HT2JiWDdvNzZtS0JrUUhmcGV0X2JXQmY1M1JVNEY2TDZBWXdjR2ljeVJFUGd2dnlYaWxGejZCREljVUZqUWR1cHR3QUcwaWM3RDN5Z1ZxdFZrb0tjZw?oc=5",
       "published": "2026-11-26",
       "source": "https://cdn.cebraspe.org.br"
     },
@@ -167,34 +195,6 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU01WY0NXYXlsM2NaWXpIZEtWdWhRS09EcDVfeVdnaUlxUFZ0ekF6TE1CTmxSdXI5eTh4b3J6eTF5Vl91OFNzOEg0aV9LNXlNZlBfTG1DZmExNmM4d2l3dlU5aUliMS1CQXJPczlEWUk3dllYOHB0V3NpYlAxSTlZUmxfVmZrdlprdnBrSTlNaVNaZG81cDZKZ0RTQlZ5MXZMdWdrbENwSGtqMzZTRUlCNlVUbw?oc=5",
       "published": "2026-11-26",
       "source": "https://biblioteca.cofen.gov.br"
-    },
-    {
-      "id": "lead-927cf43d02f0c58d",
-      "title": "AGÊNCIA REGULADORA DE SERVIÇOS PÚBLICOS DELEGADOS DO PARANÁ (AGEPAR) CONCURSO PÚBLICO PARA O PROVIMENTO DE VAGAS E A FORMA - UnB",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOLUUweVU0Ri1pX1lBMHoxc2Q5WDhPZW9IdVdfXzMtN1RkN2RhVk9jWDlTd2xHZUw4WGU5aEtFTnVTbkNZZjBqalFVc2ZDbzRmTnJFVkZFZjZYQmhXa2FnamtLVG8zSDFYOXJuVXhQZ05uNzBfV2RXZVdySlV6YWFmdk95c0tNTl9HOTVWSWF5dk5vM1RTbDJPWXE2a0FwbWVFakZaZDVrNjdsUXlmcENxLXJDNFhhRWowVEFudndqU3k5eEJNajdj?oc=5",
-      "published": "2026-11-25",
-      "source": "https://cdn.cebraspe.org.br"
-    },
-    {
-      "id": "lead-ff33df5a828970c4",
-      "title": "Universidade de Brasília registra 11,7 mil inscrições no PAS 3 Subprograma 2024 - Cebraspe",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbTA2U0h0WDNsY2pjUEFfNHBESHZSSFVjYXVlNVRsY3VvUWpMNFVDQ2FUSlRmMUtIc2d1X0VOUXRFWExsR3dxSDktTnNFUDFBRVd2WkEwNkNRTWVmWW16RmUxcVdEQ3RwU0hEaWJtR0JrRGd0RUFVTzlzMU9MUzl0Q1U4YnMtN1B2VXBmSVVPelZLQnZEY005bldVMUI0dVlEVnVKaXhUSURmSjA?oc=5",
-      "published": "2026-11-25",
-      "source": "https://www.cebraspe.org.br"
-    },
-    {
-      "id": "lead-5bfaeaaca022c4e1",
-      "title": "Concurso público do Cofen oferece oportunidades para 13 cargos de nível superior - Cofen",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcnZnY2ItZnlhUFV2TlNkekxUVWZXNmdXN01rRTFaQXpkLWlxVHllQUo0TEhkdVA0X2t1aDZMMnh1ekwzY3BkaFhpSFZLZ1F5TDRoTllTS2hWUHRqQUlzaTRYUUQxVlMtRThqRnY2Qm9mamg2VmItdjBlS2NxcXNfOUhHVE1fYUxBNURWbUxwaFdVTng3dXo3bkl0MmpyajJyUUdYOUNwNlU3QQ?oc=5",
-      "published": "2026-11-25",
-      "source": "https://www.cofen.gov.br"
-    },
-    {
-      "id": "lead-b6788fd5726375d9",
-      "title": "EDITAL Nº 1/2026 CONCURSO PÚBLICO PARA PROVIMENTO DE VAGAS E FORMAÇÃO DE CADASTRO DE RESERVA PARA CARGOS DE NÍVEL SUPERIOR - Cofen",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUEZvTXNrV2VBVDN5Y3dzSU9nVkR2eTV3blF5WUY5ODIwblZFbVZjNnAtYzNzX2hxYktMRWZveDdRM1JDczVPaFhJTjZRcFBwUVhuZ2tpazJsVVEyWEZNWWJ3UHlfV0RPS29UXzFmc2ZmdjZFUEduTGlndGg2Z0ZYVURCQlE3MTJVRXlOMnpZeVpJTGdXcU5HSnpOQWdLUVFQVnJjMkRfQkl0OXdWTmVrQ2ZVV202UktKT1hrXzJmYU9fLWdTUVRIUk1hemNkOTMxbkxLU1pabXREMTU5bE8xMQ?oc=5",
-      "published": "2026-11-25",
-      "source": "https://www.cofen.gov.br"
     }
   ]
 }
