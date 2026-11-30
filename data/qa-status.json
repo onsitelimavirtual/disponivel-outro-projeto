@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "product": "Painel de Oportunidades de Emprego",
   "engine": "QA Integridade 1.0",
-  "generatedAt": "2026-11-29T17:57:52.558Z",
+  "generatedAt": "2026-11-30T02:45:34.906Z",
   "status": "passed_with_warnings",
   "summary": "Integridade estrutural aprovada com 3 alerta(s) para revisão.",
   "totals": {
@@ -12,7 +12,7 @@
     "warnings": 3
   },
   "metrics": {
-    "jobReferences": 20,
+    "jobReferences": 19,
     "contestRecords": 5,
     "contestsInRegistrationPeriod": 0,
     "contestsWithExpiredDeadline": 5,

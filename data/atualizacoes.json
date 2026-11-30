@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T17:57:51.283Z",
+  "generatedAt": "2026-11-30T02:45:33.685Z",
   "status": "ok",
   "provider": "Google Notícias RSS (índice intermediário; não API oficial do Correio)",
   "coverage": "Apenas manchetes indexadas. Não há confirmação de inscrição aberta ou cobertura completa.",
@@ -231,18 +231,6 @@
       "published": "2026-11-18",
       "deadline": "",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNY2NCREliWnA2dTNzNzRZa0VMVUdGSEkzbk9UNWpIN2hsXzROOXZVY2JwMV9RVFROemNuWmhQYVhUYVF2eFF1bHI2S3o4WU9iOGtvS094d2hZT0lLMmlmTWY5RGp4aVJSVWpyLXNFdnpnNk8wam1wZXdwaFhpbmVXLWdXckdIT2JNUm1QdWxn?oc=5",
-      "description": "Referência encontrada no Google Notícias. Consulte a publicação e confirme prazos e disponibilidade.",
-      "origin": "automatico"
-    },
-    {
-      "id": "auto-0d1df8134edb6c1a61be",
-      "title": "Senac Goiás abre seleção com 150 vagas e salários de até R$ 10 mil",
-      "type": "Emprego",
-      "source": "Correio Braziliense",
-      "location": "Não informada",
-      "published": "2026-11-16",
-      "deadline": "",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZkdmSEJEZmM3MUtzMlZTTnM3OC1DeHJ3QUkwVmIta3pHSjZjRnctTTd3QVB0Zkp3X3hiVXRwbFkwZGY3ZVlyQ29JYzFTVjZoNEdBakoySE9sbzJLN0tubFV4QWtjREp4WGU1aUc4ODdfeC1tX3ZXaElYY3QxbThfQW9vaVJ1eDNCM1hoYnNDSHV3d0M2UG1QMmZXbm1NTGpMNkMtZ2t4cTRieEZ2VW5iTDZ2by03Z1dFN3FaR29PMXo3Wk5rbGktUURnbV9nSkFBYmRtSmN4eVIwZnVzdzd2Ug?oc=5",
       "description": "Referência encontrada no Google Notícias. Consulte a publicação e confirme prazos e disponibilidade.",
       "origin": "automatico"
     }
