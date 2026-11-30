@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "verifiedAt": "2026-10-15",
-  "generatedAt": "2026-11-30T02:45:34.285Z",
+  "generatedAt": "2026-11-30T22:42:36.165Z",
   "status": "curated_schedule",
   "discoveryStatus": "ok",
   "curationNote": "Registros selecionados manualmente a partir de páginas e editais da banca Cebraspe, consultados em 15/10/2026. Alterações posteriores exigem nova verificação.",
@@ -85,6 +85,20 @@
   ],
   "leads": [
     {
+      "id": "lead-e326df840fcafb6c",
+      "title": "CONCURSO PÚBLICO DE PROVASE TÍTULOS PARAOUTORGA DE DELEGAÇÕES DE NOTASE DE REGISTRO DO FORO EXTRAJUDICIAL DO ESTADODE MATOGR - UnB",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRDNQV2lhV19UTnhiSHRIVHo2X0ZjOGxud1VBNDdSaTQtWHFwck5kWWNfbVZTWXB5UFRrcjJJTldKbzg1TWZZT0c4bnk1SUZTOHJLVUhvTGZtRmVSbzFWRm9wZndGdjFaUzVXbGppdmV2ODgyUjJHZmZjd0V2NHJGUHBnZWlHMFBFd0hzLW9CWU5kT3pVV2p3b0o1WnlhRzRFSU5xUGdrcWU0ZkFoZXRLZ1FuSlFBWlZVd2ZqbVlndzFGZ3F2RWxwVDNlTUVrdw?oc=5",
+      "published": "2026-11-30",
+      "source": "https://cdn.cebraspe.org.br"
+    },
+    {
+      "id": "lead-4d068e1f65649b50",
+      "title": "ABERTAS AS INSCRIÇÕES para o Concurso Público 02 – CARGO TESOUREIRO - Tio Hugo",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaW9EenpOSWVjaWVvVFd0a0hpTFlEOURnTHNnS0RMaXJVdFpQb25xcEVaeFE4YUxMeENmOWNIQzQySWFLcDh0OVJEMElvS041ZFl6TGxLVnZBYUZJQl9HYlBTSUQ4WG1GMlBFclB4ang4NnNJbTVZb0FrT2YwUm0xWnp4T0xSRkNOTlNfazhid05HU0cwc0tUTEYxcGpqS2dEQkZTd0VB?oc=5",
+      "published": "2026-11-30",
+      "source": "https://tiohugo.rs.gov.br"
+    },
+    {
       "id": "lead-47e4120328376821",
       "title": "SECRETARIA DE ESTADO DA ADMINISTRAÇÃO DO MARANHÃO (SEAD/MA) POLÍCIA CIVIL DO MARANHÃO (PCMA) CONCURSO PÚBLICO PARA O PROVI - UnB",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZk9MbWNCVThmQUZLMmczNUFnM09XQUpubGRHaFg3bHZleWJnMXI5LXozOFFDQUZMM2Jram03ekFMcmhtQzlZbmU2NjUzREFfTFpVb2ktakxWZDJtaUJEa2tsTWNXVV9mYnU5Q3RLMDVGamJxYzVpcVFsc2tYbXVtUjZLc2UxSjBJbjN3NnZybzh1V3R5enVST1c5Q2xPX2JkRW8xM3ZpZ0hzdXJybkNpVDlBSG42cFNUQXlFTHZtZ2FSbXEwQ2FLNklHQ2lENU81eFlR?oc=5",
@@ -99,9 +113,16 @@
       "source": "https://aguaslindasdegoias.go.gov.br"
     },
     {
-      "id": "lead-c6fd80b7924e3c43",
+      "id": "lead-8ad95615df0e093e",
+      "title": "SECRETARIA DE ESTADO DA ADMINISTRAÇÃO DO MARANHÃO (SEAD/MA) POLÍCIA CIVIL DO MARANHÃO (PCMA) CONCURSO PÚBLICO PARA O PROVI - UnB",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaGZqa1N4T1Myb0RfUmxJRFFBUkhVUmp6c0o5dHFSREE1dE1sUUtpNEhtQjQ1amN2ZHZoZ2VHQ1ZYNUhrSVVqN2ZIeHU2Y3RISVhVQzNIWFI4ODljcl9VMndSTlNiUnZ3RWVTcHNFa3M0UFhka0NBaW1FWkJzcXpES0N1LXp2YjVGd2RkQlEtWERJb3ZVOF94MXdIa2hvZ1dQcXJIaVBQdDFVRUJ5S0hjQk16Q08wOXhLNmYzNXp6SGd5a3hjbUpqMXFBTUNkUQ?oc=5",
+      "published": "2026-11-27",
+      "source": "https://cdn.cebraspe.org.br"
+    },
+    {
+      "id": "lead-6a1bddd270e85a73",
       "title": "TRIBUNAL DE CONTAS DO ESTADO DO MARANHÃO (TCE/MA) CONCURSO PÚBLICO PARA O PROVIMENTO DE VAGAS EM CARGOS DE NÍVEL SUPERIOR E D - UnB",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSFh6a2RPUExpWlY2X0xzQzI2eDJiQnB1LXVqcXZGYUltZVlMODNOaGpRZjNEbWZ0c1F1RllpZ1QxY3U4bTZSSi1zTFhBR0xHdks5dl9DQzdWamtXelBIYTNtLXFFcEtyczhsbk5CWXVRel9GZV92YWltakRUSzRYNG0tLUwzZVlmZmpyVUZ4UDloWks4TXp0cHp4b1U4T21DMjhDeWhRNWdwNVZNV3dOVGczZjVPaWx4LUdIT3ZmWkVWV28?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONzdGUTlQQUtnU0Zta1lya3QtWWxRMi1ja0JRby1NaWZRVWxzLVh4aW5uWHZRTXFLVS1DU3Y5T2dwalJ6a1d5d3Qwdmw1bERrNU9MZVVkeWp2UU4tcGYxY1o1ZmZuT0l4d2xmWlpsUHU1ZEFFeDlVOGw5dDhHYTRzek9RWWJ5bTBLZHdVc0ZKYUg1YUxRWE8ySGEtODRVVndlNTN2S3N1N05tVS1SYnhhdjBjVGZtZ3RuOXdwLW4wekpzZms?oc=5",
       "published": "2026-11-27",
       "source": "https://cdn.cebraspe.org.br"
     },
@@ -118,6 +139,13 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPejM5RmRlZk5qckRQWTh5RkpoNTRyTWltNV8yOGhNWHBhc0M0S0hfLU5vMENES01pYXVtTWZuWnFVaTZYTEhTSnJ5RnZhTkhWVEtuNDdST256YkRPTk1vOE9Kb293RTZiU3k0UEVnd1F1S0MzTGhkMy10eUJfVFJCclh1aDczZw?oc=5",
       "published": "2026-11-27",
       "source": "https://www.manaus.am.gov.br"
+    },
+    {
+      "id": "lead-eaf6483c21b7f444",
+      "title": "Inscrições do Processo Seletivo Simplificado terminam nesta sexta-feira (27) - Prefeitura de São Pedro da Aldeia",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMU5IMmV2QUQ1aE5qQUxZRHhDWUxBUmdiX2RHS2FPXzd3alFNOXR1bjJqZmFfZlEtN00xUkNmTWY5WVlGNDNrU2xyaEZZOUZTR3ZaTDZXSnh4S2dJS0YzVlcxTXpfWmppRDk2TkxibkFJUmMxeG5EM1MyYkhtMGJBSWJjMGZqMFU1ZldZZUpReFJwZFJBbjUxTWk1VXhuQW90?oc=5",
+      "published": "2026-11-27",
+      "source": "https://pmspa.rj.gov.br"
     },
     {
       "id": "lead-57af663ded816eaa",
@@ -162,39 +190,11 @@
       "source": "https://www.taquarituba.sp.gov.br"
     },
     {
-      "id": "lead-d18ce20729fb99b8",
-      "title": "MUNICÍPIO DE PEDRAS GRANDES – CONCURSO PÚBLICO - Prefeitura de Pedras Grandes",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOHRsaXhYQXlUaEdvMHZLVjdZN0lpaG9wOTFqTmliRWlBelRoMUotVExWQ19rNHU4ZUl0cHotODZ2cks4UXF0YmQ3ZWNnbmN0c3hiOU9LTWpibGVPT3RMOURRZUFOVWphNjZEZ0VRa25CbTBvUmtldWlsRGlDT1Z5Ylc5Vnk0T3l6Ylo2YXFXNA?oc=5",
+      "id": "lead-c6fd80b7924e3c43",
+      "title": "TRIBUNAL DE CONTAS DO ESTADO DO MARANHÃO (TCE/MA) CONCURSO PÚBLICO PARA O PROVIMENTO DE VAGAS EM CARGOS DE NÍVEL SUPERIOR E D - UnB",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSFh6a2RPUExpWlY2X0xzQzI2eDJiQnB1LXVqcXZGYUltZVlMODNOaGpRZjNEbWZ0c1F1RllpZ1QxY3U4bTZSSi1zTFhBR0xHdks5dl9DQzdWamtXelBIYTNtLXFFcEtyczhsbk5CWXVRel9GZV92YWltakRUSzRYNG0tLUwzZVlmZmpyVUZ4UDloWks4TXp0cHp4b1U4T21DMjhDeWhRNWdwNVZNV3dOVGczZjVPaWx4LUdIT3ZmWkVWV28?oc=5",
       "published": "2026-11-27",
-      "source": "https://pedrasgrandes.sc.gov.br"
-    },
-    {
-      "id": "lead-9ef1069930637ed4",
-      "title": "Concursos Públicos - Prefeitura Municipal de Ararendá",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wYUNGaUZ1cUZqSFRxUnh6Skpad29fM0ZXb0VyV0I0TVRmeF9PdUJIbWtJQ3EzTE5GeEsxcHVCdWJwUzEtLTBOY01sbmlmeHdHQVlrNHk0alRjX0hya3lJdEFSdElSdm1BbXc?oc=5",
-      "published": "2026-11-27",
-      "source": "https://ararenda.ce.gov.br"
-    },
-    {
-      "id": "lead-70c870bcf30365a2",
-      "title": "PREFEITURA DE SOORETAMA-ES SECRETARIA MUNICIPAL DE EDUCAÇÃO EDITAL Nº 17 DE 27 DE NOVEMBRO DE 2026 EXTENSÃO DE CARGA HORÁRI - PREFEITURA MUNICIPAL DE SOORETAMA - ES",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05NXNQUldGcHVWcFRMSEpSR0R5dTRxYmR1cW5nTGM2UzBhLWJ2aUc5aTZZTlp6aDlYQ0ZoZ1Q2U2h5YTNYd1RQX2MwYWxob05rOTdOQVRLZ2pibU5QVHhaOE42TERua3JyYmxoOEZWVTU?oc=5",
-      "published": "2026-11-27",
-      "source": "https://sooretama.es.gov.br"
-    },
-    {
-      "id": "lead-c1a0e88c2cf30ea4",
-      "title": "Concurso para o Curso de Formação de Oficiais da Polícia Militar do Estado da Paraíba - PM - PMPB",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40RHB1MUtmdmtOb1BpaEE2dDlndWo5aGc3aE55Q1lXclFHUVdSOHcwR3VRT2FBV0ZCazlNNmhVT1RNcEN0LXo3MDRubkNkX29udUp5SWFyWHVBM3ZHcGJ2cVJZYnJsZmpLVUdTbjVLWlBoZjZra3hQYkV3?oc=5",
-      "published": "2026-11-27",
-      "source": "https://www.pm.pb.gov.br"
-    },
-    {
-      "id": "lead-eaf6483c21b7f444",
-      "title": "Inscrições do Processo Seletivo Simplificado terminam nesta sexta-feira (27) - Prefeitura de São Pedro da Aldeia",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMU5IMmV2QUQ1aE5qQUxZRHhDWUxBUmdiX2RHS2FPXzd3alFNOXR1bjJqZmFfZlEtN00xUkNmTWY5WVlGNDNrU2xyaEZZOUZTR3ZaTDZXSnh4S2dJS0YzVlcxTXpfWmppRDk2TkxibkFJUmMxeG5EM1MyYkhtMGJBSWJjMGZqMFU1ZldZZUpReFJwZFJBbjUxTWk1VXhuQW90?oc=5",
-      "published": "2026-11-27",
-      "source": "https://pmspa.rj.gov.br"
+      "source": "https://cdn.cebraspe.org.br"
     }
   ]
 }
