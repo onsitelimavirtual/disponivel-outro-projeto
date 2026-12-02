@@ -1,11 +1,23 @@
 {
-  "generatedAt": "2026-11-30T22:42:35.529Z",
+  "generatedAt": "2026-12-02T07:02:51.468Z",
   "status": "ok",
   "provider": "Google Notícias RSS (índice intermediário; não API oficial do Correio)",
   "coverage": "Apenas manchetes indexadas. Não há confirmação de inscrição aberta ou cobertura completa.",
   "feedsConsulted": 3,
   "feedsSucceeded": 3,
   "records": [
+    {
+      "id": "auto-1193ae21bf7971bed84b",
+      "title": "Agências do Trabalhador abrem 567 vagas de emprego nesta terça",
+      "type": "Emprego",
+      "source": "Correio Braziliense",
+      "location": "Não informada",
+      "published": "2026-12-01",
+      "deadline": "",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUXpwOGRxR2owNXpwemlmQUtCQ0NlWG1hWnNpVE84bmxCcTJ4Z3VaTlNORU16NVU0aTBkdW84X0VCYzVSek5pTEpTOTd2OXJOdTFOQVRCU0NGNHB4UWIyRV9YYnJVcVJCZVlmTGxyODdYSEYtZEU3MTdLYkR2cjVLRHBZei1VX19xRlRxbDdwQ3BETzh4YVdJaUctZWVIV2dha3RaYU00ZktxazFMQUgxWFlUd3N2TXFMMzRfZzJwbnJRSzM5elI3am11X1bSAdIBQVVfeXFMTVFMeDVfQ3JBZVBidmwzRHRDVi03NWtYLVoxeTlVUy1iTUFMWDMxZnFNdzVkbTdxZmRrSXRoeHR5THN3a0Z4LXdMNE1JUmdJaUt2S1FBYVhvZXdDbUl4ejFGNVNpbVFaN3ljanVpcVVaNUlGX0lhRmhyTXBIUUg4YXBJRjZvVU5PQk9RT0stYTFxWUJ6VmRwbk9rbkd4OGdyVVNTSUMyWGZoSXNGeW54c294Y0J2ZzRoY0hFWmJabFVFQ0p3bGowX3lyU0F6R0dsbThR?oc=5",
+      "description": "Referência encontrada no Google Notícias. Consulte a publicação e confirme prazos e disponibilidade.",
+      "origin": "automatico"
+    },
     {
       "id": "auto-607c1da30f8d5f037a4c",
       "title": "Agências e empresas oferecem 567 vagas de emprego",
@@ -219,18 +231,6 @@
       "published": "2026-11-22",
       "deadline": "",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQzkyU19SRDdrVm4tQXZpYmhfY0NYc3lVN2lQWVdZS01HeGVkd212YmFNeUJTdFdXWlBJRWlYOWp2dTBTelZfNTczLUxDMURMM0F1OXpONDhWOHllaGNkc3E2N2NWX01zZ0Q2aUZmNFE0Rkw5TGpJR0NKQXpnVFRCSy15eERpUWp1MDN4b1pobURWa1hYcm9ZTF9wUG5hNGpReHFOU2NReHpOSk1pdlBueWZkZXlvdjMzeWRIYkNrZThYMzJo?oc=5",
-      "description": "Referência encontrada no Google Notícias. Consulte a publicação e confirme prazos e disponibilidade.",
-      "origin": "automatico"
-    },
-    {
-      "id": "auto-f02a0aca5c90bdcae5ab",
-      "title": "Contrata-se Auxiliar Financeiro C/ - Classificados do Correio Braziliense",
-      "type": "Emprego",
-      "source": "Classificados CB",
-      "location": "Não informada",
-      "published": "2026-11-18",
-      "deadline": "",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNY2NCREliWnA2dTNzNzRZa0VMVUdGSEkzbk9UNWpIN2hsXzROOXZVY2JwMV9RVFROemNuWmhQYVhUYVF2eFF1bHI2S3o4WU9iOGtvS094d2hZT0lLMmlmTWY5RGp4aVJSVWpyLXNFdnpnNk8wam1wZXdwaFhpbmVXLWdXckdIT2JNUm1QdWxn?oc=5",
       "description": "Referência encontrada no Google Notícias. Consulte a publicação e confirme prazos e disponibilidade.",
       "origin": "automatico"
     }

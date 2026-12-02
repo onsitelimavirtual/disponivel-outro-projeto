@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "verifiedAt": "2026-10-15",
-  "generatedAt": "2026-11-30T22:42:36.165Z",
+  "generatedAt": "2026-12-02T07:02:52.116Z",
   "status": "curated_schedule",
   "discoveryStatus": "ok",
   "curationNote": "Registros selecionados manualmente a partir de páginas e editais da banca Cebraspe, consultados em 15/10/2026. Alterações posteriores exigem nova verificação.",
@@ -85,11 +85,18 @@
   ],
   "leads": [
     {
-      "id": "lead-e326df840fcafb6c",
-      "title": "CONCURSO PÚBLICO DE PROVASE TÍTULOS PARAOUTORGA DE DELEGAÇÕES DE NOTASE DE REGISTRO DO FORO EXTRAJUDICIAL DO ESTADODE MATOGR - UnB",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRDNQV2lhV19UTnhiSHRIVHo2X0ZjOGxud1VBNDdSaTQtWHFwck5kWWNfbVZTWXB5UFRrcjJJTldKbzg1TWZZT0c4bnk1SUZTOHJLVUhvTGZtRmVSbzFWRm9wZndGdjFaUzVXbGppdmV2ODgyUjJHZmZjd0V2NHJGUHBnZWlHMFBFd0hzLW9CWU5kT3pVV2p3b0o1WnlhRzRFSU5xUGdrcWU0ZkFoZXRLZ1FuSlFBWlZVd2ZqbVlndzFGZ3F2RWxwVDNlTUVrdw?oc=5",
-      "published": "2026-11-30",
-      "source": "https://cdn.cebraspe.org.br"
+      "id": "lead-c2f644b8b89ce2a7",
+      "title": "MEC e FNDE abrem inscrições para curso de capacitação para merendeiras — Ministério da Educação - GOV.BR",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYzJOR0ZGVGhlMVhmYkpjRkVKVmdDVnJmQk9jckJhdFF2RlJxOGpUb0xFMXBmRC10M2l6YUNRQWN1bEhhbWZmdkdKNk1lcUoyUHd4T1loZ2pIWlRqV0lxSE5ISmJlN3ZBWTJ6WlZLTGJmckNmWVB0Uy1WVVhJY1NiTFJpY3lmdnAwZi15djJXNzdzNWFxMnZPeHdsaWdjaloyM25sb2V6Q2l0cHdfd0hSU0w0WmZJNzJwbjU1REJDVHk4b1picVpBTjJxVQ?oc=5",
+      "published": "2026-12-01",
+      "source": "https://www.gov.br"
+    },
+    {
+      "id": "lead-67bd8355d3f3efeb",
+      "title": "Prefeitura de Itupeva vai recorrer de suspensão de concurso público com base em legislação municipal de 2015 - Prefeitura de Itupeva",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdVNMNVFhblF2SDZYSFU0NnRranNQbzlpWEtoN0JiUW5YYVVTa1M2c3IxQ0c0Tmptd2FUTWxiSmdBSFEyeGpHMGhKOV8xVjZsei10ZFpodVBWcmxUSTFuc282Q0FZUWtlb21rQlVwQWNZUHJLZFdwVURXMEJYbEVlajl3UzN1c2lvLUktWlNCajhncVlhQmZoY2VvZEtuVkF6eTNkcmNvZW0tQUh1V2FtdVdzbVlhQU5Xc3Y5UnllQVlZTlpseXdwWWtGOFVydTVhRUdFTGwyXzIxZ3FwYndhWA?oc=5",
+      "published": "2026-12-01",
+      "source": "https://www.itupeva.sp.gov.br"
     },
     {
       "id": "lead-4d068e1f65649b50",
@@ -97,6 +104,34 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaW9EenpOSWVjaWVvVFd0a0hpTFlEOURnTHNnS0RMaXJVdFpQb25xcEVaeFE4YUxMeENmOWNIQzQySWFLcDh0OVJEMElvS041ZFl6TGxLVnZBYUZJQl9HYlBTSUQ4WG1GMlBFclB4ang4NnNJbTVZb0FrT2YwUm0xWnp4T0xSRkNOTlNfazhid05HU0cwc0tUTEYxcGpqS2dEQkZTd0VB?oc=5",
       "published": "2026-11-30",
       "source": "https://tiohugo.rs.gov.br"
+    },
+    {
+      "id": "lead-6a7a5aaeb34a07a1",
+      "title": "Prefeitura de Itu abre concurso público para 95 cargos em diferentes áreas - Prefeitura de Itu",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNelQzSU9YVTY0NG9pTUp3d3RRVS1aWG0wTmE5WHB4VnpuekprNmpmc0dVZFlHT2tZZ2ZxQkhULW5vVGRqT1RaYV81SDFhMkFWdXk2b1BCOEdUejF6RTJhdzVBVy1pZVN3RDl4OXdlSFBNMXhUby1pNVJQQTEwLUpNdGt0czBBcmFPMjI3WnFQOFk4TTc0Sk1veTlyMEVsUQ?oc=5",
+      "published": "2026-11-30",
+      "source": "https://itu.sp.gov.br"
+    },
+    {
+      "id": "lead-e326df840fcafb6c",
+      "title": "CONCURSO PÚBLICO DE PROVASE TÍTULOS PARAOUTORGA DE DELEGAÇÕES DE NOTASE DE REGISTRO DO FORO EXTRAJUDICIAL DO ESTADODE MATOGR - UnB",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRDNQV2lhV19UTnhiSHRIVHo2X0ZjOGxud1VBNDdSaTQtWHFwck5kWWNfbVZTWXB5UFRrcjJJTldKbzg1TWZZT0c4bnk1SUZTOHJLVUhvTGZtRmVSbzFWRm9wZndGdjFaUzVXbGppdmV2ODgyUjJHZmZjd0V2NHJGUHBnZWlHMFBFd0hzLW9CWU5kT3pVV2p3b0o1WnlhRzRFSU5xUGdrcWU0ZkFoZXRLZ1FuSlFBWlZVd2ZqbVlndzFGZ3F2RWxwVDNlTUVrdw?oc=5",
+      "published": "2026-11-30",
+      "source": "https://cdn.cebraspe.org.br"
+    },
+    {
+      "id": "lead-23f5a716c5c8e926",
+      "title": "SECRETARIA DE ESTADO DA ADMINISTRAÇÃO DO MARANHÃO (SEAD/MA) POLÍCIA CIVIL DO MARANHÃO (PCMA) CONCURSO PÚBLICO PARA O PROVI - UnB",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNc2lYS0FMQXZvRGdscDhSRDd1b1N3cXNPem9oeVJwVkhnR2ZrRjRqY0VIVkdRR05iU3dCSy1ka2RhbE45QTB1d1AzWW1FVHdneFgtZXNrd3RXMktoWmZ5bFo1M05ON1NRWDY3T2tQUTlXTDFvZTdnZW9xc05nRjB0S2EzcjEzWFYyZjRpcnQtaWtOaThVMDdxWUpWXzRZem5IM2c4c2NHbzVvSFZFWHhUeFlzYzc3RjJkdHhVWVVXX0dBTVlvX2F6SDdkZTdkaU1PTFBR?oc=5",
+      "published": "2026-11-29",
+      "source": "https://cdn.cebraspe.org.br"
+    },
+    {
+      "id": "lead-c6fd80b7924e3c43",
+      "title": "TRIBUNAL DE CONTAS DO ESTADO DO MARANHÃO (TCE/MA) CONCURSO PÚBLICO PARA O PROVIMENTO DE VAGAS EM CARGOS DE NÍVEL SUPERIOR E D - UnB",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSFh6a2RPUExpWlY2X0xzQzI2eDJiQnB1LXVqcXZGYUltZVlMODNOaGpRZjNEbWZ0c1F1RllpZ1QxY3U4bTZSSi1zTFhBR0xHdks5dl9DQzdWamtXelBIYTNtLXFFcEtyczhsbk5CWXVRel9GZV92YWltakRUSzRYNG0tLUwzZVlmZmpyVUZ4UDloWks4TXp0cHp4b1U4T21DMjhDeWhRNWdwNVZNV3dOVGczZjVPaWx4LUdIT3ZmWkVWV28?oc=5",
+      "published": "2026-11-29",
+      "source": "https://cdn.cebraspe.org.br"
     },
     {
       "id": "lead-47e4120328376821",
@@ -120,16 +155,9 @@
       "source": "https://cdn.cebraspe.org.br"
     },
     {
-      "id": "lead-6a1bddd270e85a73",
-      "title": "TRIBUNAL DE CONTAS DO ESTADO DO MARANHÃO (TCE/MA) CONCURSO PÚBLICO PARA O PROVIMENTO DE VAGAS EM CARGOS DE NÍVEL SUPERIOR E D - UnB",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONzdGUTlQQUtnU0Zta1lya3QtWWxRMi1ja0JRby1NaWZRVWxzLVh4aW5uWHZRTXFLVS1DU3Y5T2dwalJ6a1d5d3Qwdmw1bERrNU9MZVVkeWp2UU4tcGYxY1o1ZmZuT0l4d2xmWlpsUHU1ZEFFeDlVOGw5dDhHYTRzek9RWWJ5bTBLZHdVc0ZKYUg1YUxRWE8ySGEtODRVVndlNTN2S3N1N05tVS1SYnhhdjBjVGZtZ3RuOXdwLW4wekpzZms?oc=5",
-      "published": "2026-11-27",
-      "source": "https://cdn.cebraspe.org.br"
-    },
-    {
-      "id": "lead-084968cadeebdd84",
-      "title": "TRIBUNAL DE CONTAS DA UNIÃO CONCURSO PÚBLICO PARA O PROVIMENTO DE VAGAS E A FORMAÇÃO DE CADASTRO DE RESERVA PARA O CARGO DE - UnB",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbS0ySldnZ3lCUmFUS3Bla21RTExPQzBCaFRocmlIQk9iVzZwVWZ6MnJkMUtOTWN1VHVwUExVUHkyQ1ptUTg5ZXFGOFFiNHk3YW1GdjdCYWxhV042c3VObmhxLTFlOUc4MVBYaDBCaWN5LWlFU08wU1lxdFNscDlrQUQyLTVQSG5BUG9FQ2t6ZUVKbWNIQ3g4LTBERDFBakRkd3NlaWYzUVo2WWt2V1RBbEZiZzdBWnVsa3huenNKOWp4RTE4VGc?oc=5",
+      "id": "lead-032d67c846fb73be",
+      "title": "GOVERNO DO ESTADO DE PERNAMBUCO SECRETARIA DE ADMINISTRAÇÃO – SAD/PE SECRETARIA DE DEFESA SOCIAL – SDS/PE CONCURSO PÚBLIC - UnB",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX3dXTnd4ZHFKUVc3bmtBdU9mQW1yd0o4TDA5dXNvSEVWLTRqTElCSDZUZ2dYOUtJUnZDbFczTmdENnVETFBBWVlGc1d4T0ZBWjFwNTBGQVdxTW1YUlZiWjlueXJ0Q3Q2cnFTaUJsWllTZ0NhNlFPaXRZM3lNZFZkREYxaG5BSkJja014M2F0RmwtaUgzTkQ0TUVVczVENjhiQms0c0JyZEpMWmlKaGtoeUJxcHY1d0VJQ2hWUHBhTThMdw?oc=5",
       "published": "2026-11-27",
       "source": "https://cdn.cebraspe.org.br"
     },
@@ -155,20 +183,6 @@
       "source": "https://www.guapore.rs.gov.br"
     },
     {
-      "id": "lead-681a713999da8790",
-      "title": "Concurso Publico 01/2026 - - Braço do Trombudo",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE04R0EyaENmVEs0QXlYS2VYc3JOMU9LZm9CQUNnbUJxTDdzV0hOWm15eV95NDkzUE9KTmZIN1RyMWZ6THhmVF9tWnhLTUlWQXQxMnR3M2FscU1tN2taOTdVS1BPXzFGVklKdkc1Z2ExRTcxaFdxQWJz?oc=5",
-      "published": "2026-11-27",
-      "source": "https://bracodotrombudo.sc.gov.br"
-    },
-    {
-      "id": "lead-e8d658515006014c",
-      "title": "Notícia - Inscrições para concurso público se encerram no dia 23 de novembro - Prefeitura Municipal de Novo Cabrais",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVXhPQnF5Q2ROd0VfN1cwOE1PQm1uV0xDMHpCNmQycnRNeE80TmhKOFdMdk45V1R0bFJXT1RSTVMzT3Z5LUl3Nm10SUVHMGplSEtqV05OM0l5ODVId2QwZFNhNkdKNXR2cmlreFBzcEZBWkdZWENMX0VTUDNqNmFsWXdnTW1zTEY2Z2dnUjk1ZllqVGpubXhObU54cW90UHowYXJKZ3NnTVNkeHZhRkdZT2JMWEg?oc=5",
-      "published": "2026-11-27",
-      "source": "https://www.novocabrais.rs.gov.br"
-    },
-    {
       "id": "lead-f59b323c310beeea",
       "title": "Edital DP- 4/321/26 – Concurso para Aluno-Soldado PM - Polícia Militar do Estado de São Paulo",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxON1FrcUl3Y09hUm5yaWxuS0NzaHBGLXZhaGhDTWNxM2hCZS10TjN2SzRlNGNJQi1yQmNjQkN3N2g2V3dUNWJWMDdRUHI5NzVtRzV2MDhVLWxtRWwzZHB5LW9pWkJiaE5nLVFVNzk2R3g4cEZ6b2JkSk9obUszLUFnNmZOUFdsaHRQNVpVaHlaNHhISVJfZ3pBNEtDNmxlcTJCV2VVMUJR?oc=5",
@@ -181,20 +195,6 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYmp0TmxpZHBzTVVucGZ6UmFzSlhINE9vSF9qV0RodWxSTEluR3hVZzN0UVdKNHozSmZZV3JMZHdOX3dXblpUY29qTjRTMFhDTzJoNmNNcWFSSGE0bDl6ODIzMGU1VjhxNGpzR0RNcXRGQ0h0N1dvUzVhUHlVZkdkTVV6eFhab1kxXzVGeVhIWVdfeUJFYkc0TDdwZlhOVklIQU10cWM4NjVsOFV2dmc?oc=5",
       "published": "2026-11-27",
       "source": "https://www.arealva.sp.gov.br"
-    },
-    {
-      "id": "lead-c4bb8a147aa7e8ae",
-      "title": "Notícia - Prefeitura de Taquarituba abre novo Concurso Público com salários de até R$ 22,5 mil - Prefeitura Municipal de Taquarituba",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbkJIZzdEc21rOXBJaGp5RE1ZVUhKcmlPUnpmQlFneGZiZzFQQnRXT2pqTVVYM05TVWdDNkc5b2hkNFV4NEdPdGJ6Wkx6Sk5ZbE5iUlI1Rk1XbFlHekwwRXJ4WHJka18zM2RLUlpvUUtQUW96Rjd0cTZ1TDRGU1l0TzZ5RDBGU0tnS0xWNnlicTktZ0EyLUs5aVFNODV3TzFYQkN2WTVES1pPRkxaUUVVa0JKcVV5bHV6R2dteVZod1lpVjc1YmwwU1N3?oc=5",
-      "published": "2026-11-27",
-      "source": "https://www.taquarituba.sp.gov.br"
-    },
-    {
-      "id": "lead-c6fd80b7924e3c43",
-      "title": "TRIBUNAL DE CONTAS DO ESTADO DO MARANHÃO (TCE/MA) CONCURSO PÚBLICO PARA O PROVIMENTO DE VAGAS EM CARGOS DE NÍVEL SUPERIOR E D - UnB",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSFh6a2RPUExpWlY2X0xzQzI2eDJiQnB1LXVqcXZGYUltZVlMODNOaGpRZjNEbWZ0c1F1RllpZ1QxY3U4bTZSSi1zTFhBR0xHdks5dl9DQzdWamtXelBIYTNtLXFFcEtyczhsbk5CWXVRel9GZV92YWltakRUSzRYNG0tLUwzZVlmZmpyVUZ4UDloWks4TXp0cHp4b1U4T21DMjhDeWhRNWdwNVZNV3dOVGczZjVPaWx4LUdIT3ZmWkVWV28?oc=5",
-      "published": "2026-11-27",
-      "source": "https://cdn.cebraspe.org.br"
     }
   ]
 }
