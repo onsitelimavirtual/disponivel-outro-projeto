@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "verifiedAt": "2026-10-15",
-  "generatedAt": "2026-12-03T11:44:50.796Z",
+  "generatedAt": "2026-12-04T10:42:03.568Z",
   "status": "curated_schedule",
   "discoveryStatus": "ok",
   "curationNote": "Registros selecionados manualmente a partir de páginas e editais da banca Cebraspe, consultados em 15/10/2026. Alterações posteriores exigem nova verificação.",
@@ -99,9 +99,16 @@
       "source": "https://cdn.cebraspe.org.br"
     },
     {
-      "id": "lead-c846f73b658b2669",
-      "title": "CONTROLADORIA-GERAL DA UNIÃO (CGU) CONCURSO PÚBLICO PARA O PROVIMENTO DE VAGAS E A FORMAÇÃO DE CADASTRO DE RESERVA EM CARGOS - UnB",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMlhrUndRaUZZV3hxZG5mck13N3VtMy1KUEZfSXZKWU5hX3BQczR2MEFyOGlBVWtIS1liMlhPU0czbGNqRS1Wc2VNMktSdVgwOW54eUZuMXJzUEFCdzlFcWNwallNdHBmX1FQVHRmOTVxTVM1MTNtZlE4SDFSWEYwdk9sQU9yVGZxcTRLMGtZUlM1Y0tCZlB5RmVTQVI4LXhyUjVBaTUwNGVKbGdaQlo0LTJPYkVsWnFqaGJLc2lSU2RBcGVJYkE?oc=5",
+      "id": "lead-d75b1b26741b15e7",
+      "title": "Confira as próximas etapas do concurso público para contratação de 5.000 professores no estado de SP - agenciasp.sp.gov.br",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTW9FTWdKSWhYMVNVU0dHU0dHU1pzdUwtSDgydFhIQmpxdXVzdmlNWmwtMHlNU3pHSU1mM2pZbDFoYVNiMjhIdnZEbWw1dGZpTk01RzNFOFFhajJJMkkydXFnYmkwc2xKc0RURmx3bGxYVUtoU2lGTFplVVJxSWRsS0xOYzg5bnpnMlVGd3huUGpENldEYmlxQ3ZLdVhWZElNZ3J5aTVoNklHVjVHWmdpVHVtcWhJNFlyYmNINlVwNjl5TThXNGphTlotaGtXY0dnOFhDQlkteV91XzIw?oc=5",
+      "published": "2026-12-03",
+      "source": "https://www.agenciasp.sp.gov.br"
+    },
+    {
+      "id": "lead-8a3513cfb435365e",
+      "title": "PODER JUDICIÁRIO DO ESTADO DA BAHIA TRIBUNAL DE JUSTIÇA DO ESTADO DA BAHIA CONCURSO PÚBLICO DE PROVAS E TÍTULOS PARA OUTORGA - UnB",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQX3hWTldqdEp4eWVOdW02alBvbm1SVnpBZXVYU2Y4LVN0OVhkQ2RKaVpyVXpvbWcySWV1eXgwazNhbndFN1NiRjhqbTZkd194LXBZbVdxanJzWmNQbWtMWWJqcVU2dk9HRGZZNkQyQlNpZ3NiejBWWXMxT0pwOEtqcW1rWFpscUpmc3l5SU9zbURZekFST1ZyUzVrM3ppeDZGYTVfSTlzUXpiZE8za2VWNm1lUktCOG93YV9FTmN2NWhBaTNFX1ZSTGtQMDc2UQ?oc=5",
       "published": "2026-12-02",
       "source": "https://cdn.cebraspe.org.br"
     },
@@ -111,6 +118,27 @@
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaEE4SXpLWnlvRFgwYU5vQ1R2TVpfMV90MDZKVFRwRkd0Y0V5eWs3S245ZHVUTVExMG5TM2FrUVhZZWtZRmc3MEZaclFKX0hkSDBJelQxYTJ1dHpob1JIT2ZHcWYyR0dSMDB1UlB2T0ZCMFhmVE0wcmFKcmFVMGFhY0Ztb0NhUUZCTURYM21la19vdGlGSDgtSlRQRlZGcVFaS0Q4ZHgxNHlFSEFMU0VEY3V1YldfNFFCaHk0eg?oc=5",
       "published": "2026-12-02",
       "source": "https://www.montemor.sp.gov.br"
+    },
+    {
+      "id": "lead-79bd2e9a19bfbf5e",
+      "title": "EDITAL NORMATIVO Nº 01/2026 – ABERTURA DAS INSCRIÇÕES - santaluzia.pb.gov.br",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBVZ0s1Uko4cUYxNmhmSFRSbW9sZkpqMU5nekMzTThlUHlLSmxnMmlCV2poSjZfYklQU1NnWFg4anc5eWFuRklVSVctamRMM3VPLUlGSFZfOGNDRXhUckhkQVdZUmtGUTBkaU1NSi1LdXpSeEE3WDFWWUNR?oc=5",
+      "published": "2026-12-02",
+      "source": "https://santaluzia.pb.gov.br"
+    },
+    {
+      "id": "lead-b0aa8c5c448ac2ac",
+      "title": "ALERJ APROVA PROJETO DA LEI GERAL DO CONCURSO PÚBLICO - Alerj",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE01Y2p0czlJSEhrekE1MkRvZy0tdXpUWm9MbVhGTjhRUFg3ODRCemp1ekRBVlNpVFVfT2hTcmdDN3A2ZVg5Z2hmb3BwQ3E5di1CUl9XV3JYakxOOFNTcDZrSExB?oc=5",
+      "published": "2026-12-02",
+      "source": "https://www.alerj.rj.gov.br"
+    },
+    {
+      "id": "lead-e078e9801d389f09",
+      "title": "Inscrições para o Nossa Bolsa 2027 estão abertas - FAPES",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBIMUVCcV9pTW1SWmtscjBnM1dqb3lUNWt4ZmJBQWt3LWxlelhldW5ZckZHS2xrMmE3SDNXdmE1bGNObXBuN1lwb2NqVHg3LVRTOE4taVRPYTJyY3k2dTJ3NDNYUXRBdHlHYWpaclRKQ2xTaVRRYUhRd3FaLUw?oc=5",
+      "published": "2026-12-02",
+      "source": "https://fapes.es.gov.br"
     },
     {
       "id": "lead-f64491aea3a7f12f",
@@ -125,6 +153,13 @@
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUUNfNHhUdWVGSWV5NDdJam1nSXBBRTJYWWdCMEJ1dGhDRm1fZllkQlNsTWRESVRUeWpJU1YzVXpXRnhEb2NTSWtEcG1kZkF4YmxsYk53d3RVY0U4V0l4LXVIMHR0VDY3YXN5SHpzSWJWajhXeEx3dlg1bWctcUtFdG1SUHh3WnN6dm1UVkE1ZDFDb1BDWXhSZy1mc2JhWVU1bFhkaVJZX0FmVTlTM1U1N2dvRV95YkpPNWlCaXJ3Q0hPZ2ItZ3ozNW4wekJKa19jT1R5RnpCNXRkVzk3aUgwdWhudVppLS1fQ3JZMm5IY3k5OWxYWnlXV0hR?oc=5",
       "published": "2026-12-02",
       "source": "https://www.barradogarcas.mt.gov.br"
+    },
+    {
+      "id": "lead-c846f73b658b2669",
+      "title": "CONTROLADORIA-GERAL DA UNIÃO (CGU) CONCURSO PÚBLICO PARA O PROVIMENTO DE VAGAS E A FORMAÇÃO DE CADASTRO DE RESERVA EM CARGOS - UnB",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMlhrUndRaUZZV3hxZG5mck13N3VtMy1KUEZfSXZKWU5hX3BQczR2MEFyOGlBVWtIS1liMlhPU0czbGNqRS1Wc2VNMktSdVgwOW54eUZuMXJzUEFCdzlFcWNwallNdHBmX1FQVHRmOTVxTVM1MTNtZlE4SDFSWEYwdk9sQU9yVGZxcTRLMGtZUlM1Y0tCZlB5RmVTQVI4LXhyUjVBaTUwNGVKbGdaQlo0LTJPYkVsWnFqaGJLc2lSU2RBcGVJYkE?oc=5",
+      "published": "2026-12-02",
+      "source": "https://cdn.cebraspe.org.br"
     },
     {
       "id": "lead-113a25b9297e31bc",
@@ -142,58 +177,23 @@
     },
     {
       "id": "lead-c2f644b8b89ce2a7",
-      "title": "MEC e FNDE abrem inscrições para curso de capacitação para merendeiras — Ministério da Educação - Governo Federal",
+      "title": "MEC e FNDE abrem inscrições para curso de capacitação para merendeiras — Ministério da Educação - GOV.BR",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYzJOR0ZGVGhlMVhmYkpjRkVKVmdDVnJmQk9jckJhdFF2RlJxOGpUb0xFMXBmRC10M2l6YUNRQWN1bEhhbWZmdkdKNk1lcUoyUHd4T1loZ2pIWlRqV0lxSE5ISmJlN3ZBWTJ6WlZLTGJmckNmWVB0Uy1WVVhJY1NiTFJpY3lmdnAwZi15djJXNzdzNWFxMnZPeHdsaWdjaloyM25sb2V6Q2l0cHdfd0hSU0w0WmZJNzJwbjU1REJDVHk4b1picVpBTjJxVQ?oc=5",
       "published": "2026-12-01",
       "source": "https://www.gov.br"
+    },
+    {
+      "id": "lead-8eb686325beca45d",
+      "title": "Cotia abre inscrições para o ‘Programa Mãe Cotiana’ - Prefeitura de Cotia",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9yU2RIdEtxSjFsRXdSN1hYN0I2OTltNUFMcDdoSFNoVUQwUno5UFFSdzlmZTd4SlVUQ2ZxTVRFSjBVUDVOb0ExWEpTQ25tUWdSVDVXcjJUMm8tdEJkWTc0bk5STkphSW95YjVNNFhLbEZZSXkxUzVwdmtwNEpMdDA?oc=5",
+      "published": "2026-12-01",
+      "source": "https://cotia.sp.gov.br"
     },
     {
       "id": "lead-7a2664383e3b4295",
       "title": "ESTADO DO MARANHÃO PODER JUDICIÁRIO TRIBUNAL DE JUSTIÇA DO ESTADO DO MARANHÃO CONCURSO PÚBLICO PARA O PROVIMENTO DE VAGAS E - UnB",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdEw5NTJjTE8wSW8tWi1SeXJaVzhNdVYwbGMwUVVraDQ0UndGN3k5WlBsaEpFZ2ZaaE9xTjBTSVg1ZGx5QS1iVU9lLVdWVUhKVTlyeDlOYmJ2RlMydXlnTjdsc3dSVkxQQ3JpdUpHclNTUzV1RmsyYWlPckhxSlY0NnZ1VjdlbFA3TEQ5dmFfdXFYQ0lzZm1HbDd3UlNBMnUxam9RU0gwRGdLNGQ1akNLUU5CeGdFbkdvWEJiRkIyQ3ZmM2dfeGZKYQ?oc=5",
       "published": "2026-11-30",
-      "source": "https://cdn.cebraspe.org.br"
-    },
-    {
-      "id": "lead-c90363f262986b9a",
-      "title": "Concurso Público nº01/2026 - Prefeitura de Jaboticabal - SP",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92amw5Z1VrMG9FVUxMOThnYXBSOVE2SVpqakNDb1o0Q3RBNmlzYm9Fbzh5THU3MWh1aGROdnhGc3lqMVI3UWpmRnVTOVJNelZwa292U1NTd3k1QlJoQS1CQUhSSTRkM1k?oc=5",
-      "published": "2026-11-30",
-      "source": "https://www.jaboticabal.sp.gov.br"
-    },
-    {
-      "id": "lead-4e52db93b1388098",
-      "title": "Concursos e Outros Processos - Prefeitura Municipal de Areado - MG",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWVRwT1JNQTQxd25sSGVjZ25WdWdtX2Q1dF9XT29SRUl0SUR5YUxvckRReHd2Z1FXV0Q0QXl6TmloamxLNHRYTUVJN0dibW5wQVJfcEpjY0xzai1vYmJoQ1JQSTdtRWdZWGRoaE5vU0J0a3d5YTBFdldDTzdVajhHSm1lMkMtNmRtd1VOZ2c1MmEwTnRKWnc?oc=5",
-      "published": "2026-11-30",
-      "source": "https://areado.mg.gov.br"
-    },
-    {
-      "id": "lead-4d068e1f65649b50",
-      "title": "ABERTAS AS INSCRIÇÕES para o Concurso Público 02 – CARGO TESOUREIRO - Tio Hugo",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaW9EenpOSWVjaWVvVFd0a0hpTFlEOURnTHNnS0RMaXJVdFpQb25xcEVaeFE4YUxMeENmOWNIQzQySWFLcDh0OVJEMElvS041ZFl6TGxLVnZBYUZJQl9HYlBTSUQ4WG1GMlBFclB4ang4NnNJbTVZb0FrT2YwUm0xWnp4T0xSRkNOTlNfazhid05HU0cwc0tUTEYxcGpqS2dEQkZTd0VB?oc=5",
-      "published": "2026-11-30",
-      "source": "https://tiohugo.rs.gov.br"
-    },
-    {
-      "id": "lead-6a7a5aaeb34a07a1",
-      "title": "Prefeitura de Itu abre concurso público para 95 cargos em diferentes áreas - Prefeitura de Itu",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNelQzSU9YVTY0NG9pTUp3d3RRVS1aWG0wTmE5WHB4VnpuekprNmpmc0dVZFlHT2tZZ2ZxQkhULW5vVGRqT1RaYV81SDFhMkFWdXk2b1BCOEdUejF6RTJhdzVBVy1pZVN3RDl4OXdlSFBNMXhUby1pNVJQQTEwLUpNdGt0czBBcmFPMjI3WnFQOFk4TTc0Sk1veTlyMEVsUQ?oc=5",
-      "published": "2026-11-30",
-      "source": "https://itu.sp.gov.br"
-    },
-    {
-      "id": "lead-e326df840fcafb6c",
-      "title": "CONCURSO PÚBLICO DE PROVASE TÍTULOS PARAOUTORGA DE DELEGAÇÕES DE NOTASE DE REGISTRO DO FORO EXTRAJUDICIAL DO ESTADODE MATOGR - UnB",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRDNQV2lhV19UTnhiSHRIVHo2X0ZjOGxud1VBNDdSaTQtWHFwck5kWWNfbVZTWXB5UFRrcjJJTldKbzg1TWZZT0c4bnk1SUZTOHJLVUhvTGZtRmVSbzFWRm9wZndGdjFaUzVXbGppdmV2ODgyUjJHZmZjd0V2NHJGUHBnZWlHMFBFd0hzLW9CWU5kT3pVV2p3b0o1WnlhRzRFSU5xUGdrcWU0ZkFoZXRLZ1FuSlFBWlZVd2ZqbVlndzFGZ3F2RWxwVDNlTUVrdw?oc=5",
-      "published": "2026-11-30",
-      "source": "https://cdn.cebraspe.org.br"
-    },
-    {
-      "id": "lead-c6fd80b7924e3c43",
-      "title": "TRIBUNAL DE CONTAS DO ESTADO DO MARANHÃO (TCE/MA) CONCURSO PÚBLICO PARA O PROVIMENTO DE VAGAS EM CARGOS DE NÍVEL SUPERIOR E D - UnB",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSFh6a2RPUExpWlY2X0xzQzI2eDJiQnB1LXVqcXZGYUltZVlMODNOaGpRZjNEbWZ0c1F1RllpZ1QxY3U4bTZSSi1zTFhBR0xHdks5dl9DQzdWamtXelBIYTNtLXFFcEtyczhsbk5CWXVRel9GZV92YWltakRUSzRYNG0tLUwzZVlmZmpyVUZ4UDloWks4TXp0cHp4b1U4T21DMjhDeWhRNWdwNVZNV3dOVGczZjVPaWx4LUdIT3ZmWkVWV28?oc=5",
-      "published": "2026-11-29",
       "source": "https://cdn.cebraspe.org.br"
     }
   ]

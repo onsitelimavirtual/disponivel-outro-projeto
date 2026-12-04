@@ -1,11 +1,35 @@
 {
-  "generatedAt": "2026-12-03T11:44:50.207Z",
+  "generatedAt": "2026-12-04T10:42:03.011Z",
   "status": "ok",
   "provider": "Google Notícias RSS (índice intermediário; não API oficial do Correio)",
   "coverage": "Apenas manchetes indexadas. Não há confirmação de inscrição aberta ou cobertura completa.",
   "feedsConsulted": 3,
   "feedsSucceeded": 3,
   "records": [
+    {
+      "id": "auto-059ab4fb9321e5421e78",
+      "title": "Agências do Trabalhador oferecem 1.045 vagas no DF nesta sexta (4/12)",
+      "type": "Emprego",
+      "source": "Correio Braziliense",
+      "location": "Não informada",
+      "published": "2026-12-04",
+      "deadline": "",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaWZPdFNSaGpyaXlqN3pMQ09ZaWRMYzlXRXFVd1hPeU9ncUdpUmNZQm42aFBTMVd4aGc1WE81aW04MHQ3NWNGNGR1WkpRSDJfeDRqSDl4RWhnOGpZOHNlT0toNGg5VFFINHpwV2M4NnZ0UWJvaFBHMXBWRzI2cDNYVWVfcXFRZW1qTXhMRkdwZHNhUkdXY0JTSlJUUkdkQ0JNYkxYQklMdU85Q3E2eTU5TVdWZFhnUlVrc2paQXBuMjFnOWFYNHFyaHE4QzJxUXlDSGFn0gHYAUFVX3lxTFBMblV5ei0xbEljalhfUUJzLVdpTl80OTk5MFhianhBMG8yeHk2Vi1ZanNrUndycVMzem1ibGhYV1NZM2ZQQWY5V2V2NWxTZnhfdzJNWTNiVmlnNDFiZERWUElhVDI5QVFVTnpHYUVQSWdEM190b3A4eTVUdFJQN0J3bW1Gdk1PZy1JYXZxS3FfMFdQcUEtdXhhUjM2ZXZoWkItZ1ZyWEtyc1dfZnp0U3pMUVRZR1JHV0RhOHlqaXowNlg1NjN4NjRsaGJPVFBsVnlsQUtGbW5JMg?oc=5",
+      "description": "Referência encontrada no Google Notícias. Consulte a publicação e confirme prazos e disponibilidade.",
+      "origin": "automatico"
+    },
+    {
+      "id": "auto-5a0e10339cb56cbd439f",
+      "title": "Banco oferece vagas para pessoas com deficiência",
+      "type": "Emprego",
+      "source": "Correio Braziliense",
+      "location": "Não informada",
+      "published": "2026-12-03",
+      "deadline": "",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZy1ZanBxcFAtVE55S09aZ1lESzN5bUJmdUlnV2cxcXkzTlZ1cmRDRmFCYy15U2pMclpBMTNIc3hib0g0enE0QmxDZkd0MzIxX1pjQWlzd1BKcmc1OTEyVmVpNzV1blRNMDRUejZXeGN4MHBqazdJUjFfbkRNYzA1LS04Q25hcVlwdG93enZxWXpLaVIwSUNnS1l1Q3kwR1E3UGh3VGktNndZa1huUjZULWtRSDAwN0ZaMlJ2SGdTZVYyUHlFd3RkdGt3N0VMa2E4?oc=5",
+      "description": "Referência encontrada no Google Notícias. Consulte a publicação e confirme prazos e disponibilidade.",
+      "origin": "automatico"
+    },
     {
       "id": "auto-1193ae21bf7971bed84b",
       "title": "Agências do Trabalhador abrem 567 vagas de emprego nesta terça",
