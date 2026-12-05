@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "verifiedAt": "2026-10-15",
-  "generatedAt": "2026-12-05T02:56:41.400Z",
+  "generatedAt": "2026-12-05T18:09:31.793Z",
   "status": "curated_schedule",
   "discoveryStatus": "ok",
   "curationNote": "Registros selecionados manualmente a partir de páginas e editais da banca Cebraspe, consultados em 15/10/2026. Alterações posteriores exigem nova verificação.",
@@ -85,6 +85,13 @@
   ],
   "leads": [
     {
+      "id": "lead-113a25b9297e31bc",
+      "title": "CONTROLADORIA-GERAL DA UNIÃO (CGU) CONCURSO PÚBLICO PARA O PROVIMENTO DE VAGAS E A FORMAÇÃO DE CADASTRO DE RESERVA EM CARGOS - UnB",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQblVpck5ZVTRIYkJod0FoNW1VVE1HdFpUYWQ0THFKSjhJS1VLR3JqY2Q0VEFrNXJzRnZpM0VDTGV5aE5uMDNoRDNBNC1nZDlCQUFlZFdHS3E5Wk1SckIxdmIxNXM4YS04WWN3UjNyYlZNZGxMV053NzJQSjF5MzRlNzhNbXB6RDN2MTNMbFAxallRR0xPQmVIMUVNNGlYc040QVNfZE5xbmdRT2lUZ1gyeS1OanNjY0p0UndqRldQemlGSVRkbUE?oc=5",
+      "published": "2026-12-05",
+      "source": "https://cdn.cebraspe.org.br"
+    },
+    {
       "id": "lead-d57b65125a144f91",
       "title": "PREFEITURA DE SANTA LUZIA SECRETARIA MUNICIPAL DE EDUCAÇÃO EDITAL N°03/2026 - DOESL – SANTA LUZIA",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZEVWclBITzhxX2RKRkdyTFRBeTFNdW5Ka2tCbGo3QnFqc1FPMl9hQUI1NnBtcGJYOEhxcndDck5CVjg0SDg2NGtOZDF2MWR4Rk5zNTk4N0dTckRBbUNpR2FxME55VFdPbE9HTGVja2x3cENKVnIwVVlEQUlQWmZIa2prTDJlaGlIUVpjUWhfWS1SLWNuU0FweVhUUEt3NGUwUkNhR0ZtVmtQUHpBa09oMw?oc=5",
@@ -97,6 +104,13 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONWpHY2tYNnBiai0teXVmbU84MThxblhRZnh1VVVDN1NaZkw2bkN4OHg0SlJUY0NHNTJzQ2xPTWpzRnZuZXNFb0lmemREeHctd3NNc002V3FYNjI5eC1JYTRIWUtpVHBrVDV4SmNGWmppSTFiN0M4dmNBcEtxOWhvVkt5QnA1dw?oc=5",
       "published": "2026-12-04",
       "source": "https://www.manaus.am.gov.br"
+    },
+    {
+      "id": "lead-3a9a4ffb40bccfd3",
+      "title": "Prefeitura de Santa Luzia lança concurso público com 168 vagas para novos servidores e abre inscrições em 8 de dezembro - santaluzia.pb.gov.br",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBxLS1VNWlQbFFxVnFmZFZPZmlUNG9XVlpSeHdPaTF3MWE3Z0YybWR3eGdTbUZyY0k5WTBtRWRSMFNzaHhQaUdmNWptZHJjQVdLb1BGMEFDZnFxWEVCbzFKanlxQXpZMFRHU0NYbU04YjdQd3dtN3Nz?oc=5",
+      "published": "2026-12-04",
+      "source": "https://santaluzia.pb.gov.br"
     },
     {
       "id": "lead-6e02332d113800f1",
@@ -113,16 +127,9 @@
       "source": "https://www.saolourencodosul.rs.gov.br"
     },
     {
-      "id": "lead-a66c37d049b9366c",
-      "title": "TRIBUNAL DE CONTAS DO ESTADO DO ACRE (TCE/AC) CONCURSO PÚBLICO PARA O PROVIMENTO DE VAGA E PARA A FORMAÇÃO DE CADASTRO DE RES - UnB",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSHFfalh1TDlSOHBqdGJaM1d3WTRjM1JGcnEzall5eWJBWTNUUFVmWFR4SmFUU3A4YkIzcm1tNHNvVW15LUNQSEZaN2VsRFhEQ3lQbEJkT1pDWjdLYzZIZUFmemJLblE4Z21RSzF0c05RYVZ6bExPZmcwY0dodWlLMGVYTVNkclJkLUZNX3FEY1FULXBCMEJvYTg5MXdjNUNvLXNOSy02UVVaWkE1NUNWMjJPdlRRTlpfTUZtUWZDcmU0SlE?oc=5",
-      "published": "2026-12-03",
-      "source": "https://cdn.cebraspe.org.br"
-    },
-    {
-      "id": "lead-e668ce8bd2125dd2",
-      "title": "TRIBUNAL DE CONTAS DO ESTADO DO ACRE (TCE/AC) CONCURSO PÚBLICO PARA O PROVIMENTO DE VAGA E PARA A FORMAÇÃO DE CADASTRO DE RES - UnB",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOckZXSHVtdnpYNUltd3RwUjRwQ2VrdlB0VnliY1FKZk5PWFpneXpsVUUxMXdKT3VCVjluZnJPLTVZV3lEbVhBa19uWXBrcGhqSU5UZl83Q0hlRExOSTVHM045NURGcENOYzJZQ1ZucmFEV1lscXUtNnBfajlzVWZXdzg5WlEtNExBQUNvTTFub2Q4N0dmdzVLY2tsZ05uaDNlak9HNTNzSEVucmxtOGpfUE00ZmNycjFEVmJWdE94TVZDZWs?oc=5",
+      "id": "lead-61977f97370a600e",
+      "title": "SERVIÇO FEDERAL DE PROCESSAMENTO DE DADOS – SERPRO CONCURSO PÚBLICO PARA O PREENCHIMENTO DE VAGAS E A FORMAÇÃODE CADASTRO - UnB",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTHVnRV9rRnlqTkZzUm1KeDYzV25KUU45czltNFhzRnczQ19LWlczYW5QcFJaRjVYcjVzQUowa2xSdjNzd29PbjFRblpLM25FZG10aFBGMFcxdkV1UzJrc3VaVHM3UERORkFVeXpta3dEMXB4NEN5eGJfR3d6QWppSmRSYlNwZWN0a0dodDNjWEVPc0RUWTBHZFNnRmJaRTlfZFR3cmhFWmF6UmliUXpYcUVLQ1VuWHVfTE5rV3dsUWlKRjA?oc=5",
       "published": "2026-12-03",
       "source": "https://cdn.cebraspe.org.br"
     },
@@ -139,6 +146,27 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tTlpmQUl3OEJTUFZJZnN0cnd3MmVoZVpqby1oRHRsdHY0RDRqdXUtOWo5REZ2UUxTdTZ1OUpZeGVQNjQ4dWNNRFAzVFhnUm9KT0V1bWVPZVI3bHc?oc=5",
       "published": "2026-12-03",
       "source": "https://www.portovelho.ro.gov.br"
+    },
+    {
+      "id": "lead-71ee61f55ca6dbb5",
+      "title": "CONCURSO Nº 13.01, DE 2 DE DEZEMBRO DE 2026 - Diário Oficial do Estado de São Paulo",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWjZaUWQtcGFyWTY3OGpUaFJVemttNXJ1WTNVWHp2Qzhmd3VtMld5NEoybFdUMWtNZXVjN0xsR1BGNkNQLW1mWThZN005LWNKM2dKd1lWME45VjhlQWt5N3VDSFpGMUNrQkFicXhBVllFR3NLcnZibmpSOG5mSnVWWmVlNTg1eFpGZVpMRHN4NnJFM2t0NktjYTNiTjhHMGlTTGZMeFpPNmNkZnVqOE82TVFWMVNRa0xORVNmS2NSRDlFMkRtbXZ4T2hyeC1BemxJU2JycEVadzVRU3FFOEE?oc=5",
+      "published": "2026-12-03",
+      "source": "https://www.doe.sp.gov.br"
+    },
+    {
+      "id": "lead-a66c37d049b9366c",
+      "title": "TRIBUNAL DE CONTAS DO ESTADO DO ACRE (TCE/AC) CONCURSO PÚBLICO PARA O PROVIMENTO DE VAGA E PARA A FORMAÇÃO DE CADASTRO DE RES - UnB",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSHFfalh1TDlSOHBqdGJaM1d3WTRjM1JGcnEzall5eWJBWTNUUFVmWFR4SmFUU3A4YkIzcm1tNHNvVW15LUNQSEZaN2VsRFhEQ3lQbEJkT1pDWjdLYzZIZUFmemJLblE4Z21RSzF0c05RYVZ6bExPZmcwY0dodWlLMGVYTVNkclJkLUZNX3FEY1FULXBCMEJvYTg5MXdjNUNvLXNOSy02UVVaWkE1NUNWMjJPdlRRTlpfTUZtUWZDcmU0SlE?oc=5",
+      "published": "2026-12-03",
+      "source": "https://cdn.cebraspe.org.br"
+    },
+    {
+      "id": "lead-e668ce8bd2125dd2",
+      "title": "TRIBUNAL DE CONTAS DO ESTADO DO ACRE (TCE/AC) CONCURSO PÚBLICO PARA O PROVIMENTO DE VAGA E PARA A FORMAÇÃO DE CADASTRO DE RES - UnB",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOckZXSHVtdnpYNUltd3RwUjRwQ2VrdlB0VnliY1FKZk5PWFpneXpsVUUxMXdKT3VCVjluZnJPLTVZV3lEbVhBa19uWXBrcGhqSU5UZl83Q0hlRExOSTVHM045NURGcENOYzJZQ1ZucmFEV1lscXUtNnBfajlzVWZXdzg5WlEtNExBQUNvTTFub2Q4N0dmdzVLY2tsZ05uaDNlak9HNTNzSEVucmxtOGpfUE00ZmNycjFEVmJWdE94TVZDZWs?oc=5",
+      "published": "2026-12-03",
+      "source": "https://cdn.cebraspe.org.br"
     },
     {
       "id": "lead-c846f73b658b2669",
@@ -167,34 +195,6 @@
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUczVqQkhuRGpBY1UtcVJycWhPWDkxamUwMk5YckNZaTNIWFYyN202WGNCVkZkOXFzanZ1ZkRab1NGbE9odl9CSEhyU3VtSUM1SVU3cWpJQjN5V0FUb0lZajF3?oc=5",
       "published": "2026-12-02",
       "source": "https://www.duartina.sp.gov.br"
-    },
-    {
-      "id": "lead-79bd2e9a19bfbf5e",
-      "title": "EDITAL NORMATIVO Nº 01/2026 – ABERTURA DAS INSCRIÇÕES - santaluzia.pb.gov.br",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBVZ0s1Uko4cUYxNmhmSFRSbW9sZkpqMU5nekMzTThlUHlLSmxnMmlCV2poSjZfYklQU1NnWFg4anc5eWFuRklVSVctamRMM3VPLUlGSFZfOGNDRXhUckhkQVdZUmtGUTBkaU1NSi1LdXpSeEE3WDFWWUNR?oc=5",
-      "published": "2026-12-02",
-      "source": "https://santaluzia.pb.gov.br"
-    },
-    {
-      "id": "lead-29ee321425227adb",
-      "title": "PREFEITURA DE MONTE MOR ABRE CONCURSO PÚBLICO PARA GUARDA CIVIL - Prefeitura Municipal de Monte Mor",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaEE4SXpLWnlvRFgwYU5vQ1R2TVpfMV90MDZKVFRwRkd0Y0V5eWs3S245ZHVUTVExMG5TM2FrUVhZZWtZRmc3MEZaclFKX0hkSDBJelQxYTJ1dHpob1JIT2ZHcWYyR0dSMDB1UlB2T0ZCMFhmVE0wcmFKcmFVMGFhY0Ztb0NhUUZCTURYM21la19vdGlGSDgtSlRQRlZGcVFaS0Q4ZHgxNHlFSEFMU0VEY3V1YldfNFFCaHk0eg?oc=5",
-      "published": "2026-12-02",
-      "source": "https://www.montemor.sp.gov.br"
-    },
-    {
-      "id": "lead-b0aa8c5c448ac2ac",
-      "title": "ALERJ APROVA PROJETO DA LEI GERAL DO CONCURSO PÚBLICO - Alerj",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE01Y2p0czlJSEhrekE1MkRvZy0tdXpUWm9MbVhGTjhRUFg3ODRCemp1ekRBVlNpVFVfT2hTcmdDN3A2ZVg5Z2hmb3BwQ3E5di1CUl9XV3JYakxOOFNTcDZrSExB?oc=5",
-      "published": "2026-12-02",
-      "source": "https://www.alerj.rj.gov.br"
-    },
-    {
-      "id": "lead-33820ff4dcc5de43",
-      "title": "Prefeitura promove aulão preparatório gratuito para o Concurso Público nº 01/2026 - Prefeitura de Caçapava",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVVNfbUZkM25BMTBuNTA1X2p5Rm5TbGJPTmFSamRsXzkwUF83enpEOTVtUWpKLVhFZExjMVBYN3BRejhkQjRTa0JraFlQbm5UOUhBczh4YmsyZW82Sl9pQ290UzhEVWwtNWF5a2Q5MUlNbERJdkliMW1Xb0ZuallWU1YzR3dxd0RoNTctTWhUY0IwVEdZWDFSQjVQY0V4MDF5WVFHazdJV0ZVb1RpUC1KTkJJTkZERGZJeGptaGh3?oc=5",
-      "published": "2026-12-02",
-      "source": "https://cacapava.sp.gov.br"
     }
   ]
 }
