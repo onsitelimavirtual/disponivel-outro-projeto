@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "verifiedAt": "2026-10-15",
-  "generatedAt": "2026-12-04T10:42:03.568Z",
+  "generatedAt": "2026-12-05T02:56:41.400Z",
   "status": "curated_schedule",
   "discoveryStatus": "ok",
   "curationNote": "Registros selecionados manualmente a partir de páginas e editais da banca Cebraspe, consultados em 15/10/2026. Alterações posteriores exigem nova verificação.",
@@ -85,6 +85,34 @@
   ],
   "leads": [
     {
+      "id": "lead-d57b65125a144f91",
+      "title": "PREFEITURA DE SANTA LUZIA SECRETARIA MUNICIPAL DE EDUCAÇÃO EDITAL N°03/2026 - DOESL – SANTA LUZIA",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZEVWclBITzhxX2RKRkdyTFRBeTFNdW5Ka2tCbGo3QnFqc1FPMl9hQUI1NnBtcGJYOEhxcndDck5CVjg0SDg2NGtOZDF2MWR4Rk5zNTk4N0dTckRBbUNpR2FxME55VFdPbE9HTGVja2x3cENKVnIwVVlEQUlQWmZIa2prTDJlaGlIUVpjUWhfWS1SLWNuU0FweVhUUEt3NGUwUkNhR0ZtVmtQUHpBa09oMw?oc=5",
+      "published": "2026-12-05",
+      "source": "https://dom.santaluzia.mg.gov.br"
+    },
+    {
+      "id": "lead-ce34af9c5bd5ce62",
+      "title": "Prefeito Renato Junior autoriza novo concurso público do Implurb e retoma oferta de vagas após 15 anos - Prefeitura de Manaus",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONWpHY2tYNnBiai0teXVmbU84MThxblhRZnh1VVVDN1NaZkw2bkN4OHg0SlJUY0NHNTJzQ2xPTWpzRnZuZXNFb0lmemREeHctd3NNc002V3FYNjI5eC1JYTRIWUtpVHBrVDV4SmNGWmppSTFiN0M4dmNBcEtxOWhvVkt5QnA1dw?oc=5",
+      "published": "2026-12-04",
+      "source": "https://www.manaus.am.gov.br"
+    },
+    {
+      "id": "lead-6e02332d113800f1",
+      "title": "Concurso da Manausprev reúne 18,9 mil candidatos para provas neste domingo - Prefeitura de Manaus",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTTlwTk5LMlVEa1NUNTcxNld0bkMtc2lVWS1IcUpGNlEwbXVJZ2J1V1VFdTlINEpueTNIdUJzWHJwQWRCTnR4NjU4RUhVNzRfTTRjSm11VTIzY1FpXy1XZEhheEhHZFYxS1FjajBoeFpPZUF6VU51YjR1WTRoQjFyT3pfRjdyYTVhTGtaRlhjV2lwQnM?oc=5",
+      "published": "2026-12-04",
+      "source": "https://www.manaus.am.gov.br"
+    },
+    {
+      "id": "lead-c2c532e5a9820d6a",
+      "title": "SMECD divulga classificação das inscrições, lista de contemplados e lista de espera para a etapa... - São Lourenço do Sul",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUUFHM2tndkIyZEc3WFV3cWtacWliNXd0cUVvRTByMlkxZGlSMnM4dExndGpGUmxidnNzblUwcnBtbzAwUEVEcVd2ZnZMTWlnWEo5NmJmUWdhQnNKWkh3Qm1MWFNJQldBcXg4OERVbUIwdGk4ZlJ0SGdBN1lZajJ5R3JkUUhtMTlZdWZMQlVmMXliaEQtUjREYlZ1bEllNk1vWkgyWEVNZExqWWczRGxqR1VVOF9lN2dnNkZCNkVoNnhfODBWcjRrN3NlV3BONHNibTdpTXczOU5DcGpLVTZ5R25wNktaZE40eVhldl9xcllIYS1iSHgxQUk2Ym02b3BZ?oc=5",
+      "published": "2026-12-04",
+      "source": "https://www.saolourencodosul.rs.gov.br"
+    },
+    {
       "id": "lead-a66c37d049b9366c",
       "title": "TRIBUNAL DE CONTAS DO ESTADO DO ACRE (TCE/AC) CONCURSO PÚBLICO PARA O PROVIMENTO DE VAGA E PARA A FORMAÇÃO DE CADASTRO DE RES - UnB",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSHFfalh1TDlSOHBqdGJaM1d3WTRjM1JGcnEzall5eWJBWTNUUFVmWFR4SmFUU3A4YkIzcm1tNHNvVW15LUNQSEZaN2VsRFhEQ3lQbEJkT1pDWjdLYzZIZUFmemJLblE4Z21RSzF0c05RYVZ6bExPZmcwY0dodWlLMGVYTVNkclJkLUZNX3FEY1FULXBCMEJvYTg5MXdjNUNvLXNOSy02UVVaWkE1NUNWMjJPdlRRTlpfTUZtUWZDcmU0SlE?oc=5",
@@ -106,53 +134,11 @@
       "source": "https://www.agenciasp.sp.gov.br"
     },
     {
-      "id": "lead-8a3513cfb435365e",
-      "title": "PODER JUDICIÁRIO DO ESTADO DA BAHIA TRIBUNAL DE JUSTIÇA DO ESTADO DA BAHIA CONCURSO PÚBLICO DE PROVAS E TÍTULOS PARA OUTORGA - UnB",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQX3hWTldqdEp4eWVOdW02alBvbm1SVnpBZXVYU2Y4LVN0OVhkQ2RKaVpyVXpvbWcySWV1eXgwazNhbndFN1NiRjhqbTZkd194LXBZbVdxanJzWmNQbWtMWWJqcVU2dk9HRGZZNkQyQlNpZ3NiejBWWXMxT0pwOEtqcW1rWFpscUpmc3l5SU9zbURZekFST1ZyUzVrM3ppeDZGYTVfSTlzUXpiZE8za2VWNm1lUktCOG93YV9FTmN2NWhBaTNFX1ZSTGtQMDc2UQ?oc=5",
-      "published": "2026-12-02",
-      "source": "https://cdn.cebraspe.org.br"
-    },
-    {
-      "id": "lead-29ee321425227adb",
-      "title": "PREFEITURA DE MONTE MOR ABRE CONCURSO PÚBLICO PARA GUARDA CIVIL - Prefeitura Municipal de Monte Mor",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaEE4SXpLWnlvRFgwYU5vQ1R2TVpfMV90MDZKVFRwRkd0Y0V5eWs3S245ZHVUTVExMG5TM2FrUVhZZWtZRmc3MEZaclFKX0hkSDBJelQxYTJ1dHpob1JIT2ZHcWYyR0dSMDB1UlB2T0ZCMFhmVE0wcmFKcmFVMGFhY0Ztb0NhUUZCTURYM21la19vdGlGSDgtSlRQRlZGcVFaS0Q4ZHgxNHlFSEFMU0VEY3V1YldfNFFCaHk0eg?oc=5",
-      "published": "2026-12-02",
-      "source": "https://www.montemor.sp.gov.br"
-    },
-    {
-      "id": "lead-79bd2e9a19bfbf5e",
-      "title": "EDITAL NORMATIVO Nº 01/2026 – ABERTURA DAS INSCRIÇÕES - santaluzia.pb.gov.br",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBVZ0s1Uko4cUYxNmhmSFRSbW9sZkpqMU5nekMzTThlUHlLSmxnMmlCV2poSjZfYklQU1NnWFg4anc5eWFuRklVSVctamRMM3VPLUlGSFZfOGNDRXhUckhkQVdZUmtGUTBkaU1NSi1LdXpSeEE3WDFWWUNR?oc=5",
-      "published": "2026-12-02",
-      "source": "https://santaluzia.pb.gov.br"
-    },
-    {
-      "id": "lead-b0aa8c5c448ac2ac",
-      "title": "ALERJ APROVA PROJETO DA LEI GERAL DO CONCURSO PÚBLICO - Alerj",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE01Y2p0czlJSEhrekE1MkRvZy0tdXpUWm9MbVhGTjhRUFg3ODRCemp1ekRBVlNpVFVfT2hTcmdDN3A2ZVg5Z2hmb3BwQ3E5di1CUl9XV3JYakxOOFNTcDZrSExB?oc=5",
-      "published": "2026-12-02",
-      "source": "https://www.alerj.rj.gov.br"
-    },
-    {
-      "id": "lead-e078e9801d389f09",
-      "title": "Inscrições para o Nossa Bolsa 2027 estão abertas - FAPES",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBIMUVCcV9pTW1SWmtscjBnM1dqb3lUNWt4ZmJBQWt3LWxlelhldW5ZckZHS2xrMmE3SDNXdmE1bGNObXBuN1lwb2NqVHg3LVRTOE4taVRPYTJyY3k2dTJ3NDNYUXRBdHlHYWpaclRKQ2xTaVRRYUhRd3FaLUw?oc=5",
-      "published": "2026-12-02",
-      "source": "https://fapes.es.gov.br"
-    },
-    {
-      "id": "lead-f64491aea3a7f12f",
-      "title": "EDITAL RETIFICADO Nº 002/2026/GS/SME/JURUENA-MT. - juruena.mt.gov.br",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5Vjc3ei1zRHlPbUVFSHV6SHBPUlV2d090RzBScHZVdE10SGlZekxmVjZ3OVpwcDBZWVBPRndXVzVpVU85V0VJQWNzdURiakMyd2Q2aHJ3RW9QZDNwV19sQ0N3?oc=5",
-      "published": "2026-12-02",
-      "source": "https://www.juruena.mt.gov.br"
-    },
-    {
-      "id": "lead-ad8c279670b7f2de",
-      "title": "Prefeitura de Barra do Garças segue com inscrições abertas para concurso público com 387 vagas na Educação - Prefeitura Municipal de Barra do Garças",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUUNfNHhUdWVGSWV5NDdJam1nSXBBRTJYWWdCMEJ1dGhDRm1fZllkQlNsTWRESVRUeWpJU1YzVXpXRnhEb2NTSWtEcG1kZkF4YmxsYk53d3RVY0U4V0l4LXVIMHR0VDY3YXN5SHpzSWJWajhXeEx3dlg1bWctcUtFdG1SUHh3WnN6dm1UVkE1ZDFDb1BDWXhSZy1mc2JhWVU1bFhkaVJZX0FmVTlTM1U1N2dvRV95YkpPNWlCaXJ3Q0hPZ2ItZ3ozNW4wekJKa19jT1R5RnpCNXRkVzk3aUgwdWhudVppLS1fQ3JZMm5IY3k5OWxYWnlXV0hR?oc=5",
-      "published": "2026-12-02",
-      "source": "https://www.barradogarcas.mt.gov.br"
+      "id": "lead-0a70f21c58ed5bd5",
+      "title": "Locais de prova do concurso da Educação já estão disponíveis - Prefeitura de Porto Velho",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tTlpmQUl3OEJTUFZJZnN0cnd3MmVoZVpqby1oRHRsdHY0RDRqdXUtOWo5REZ2UUxTdTZ1OUpZeGVQNjQ4dWNNRFAzVFhnUm9KT0V1bWVPZVI3bHc?oc=5",
+      "published": "2026-12-03",
+      "source": "https://www.portovelho.ro.gov.br"
     },
     {
       "id": "lead-c846f73b658b2669",
@@ -162,39 +148,53 @@
       "source": "https://cdn.cebraspe.org.br"
     },
     {
-      "id": "lead-113a25b9297e31bc",
-      "title": "CONTROLADORIA-GERAL DA UNIÃO (CGU) CONCURSO PÚBLICO PARA O PROVIMENTO DE VAGAS E A FORMAÇÃO DE CADASTRO DE RESERVA EM CARGOS - UnB",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQblVpck5ZVTRIYkJod0FoNW1VVE1HdFpUYWQ0THFKSjhJS1VLR3JqY2Q0VEFrNXJzRnZpM0VDTGV5aE5uMDNoRDNBNC1nZDlCQUFlZFdHS3E5Wk1SckIxdmIxNXM4YS04WWN3UjNyYlZNZGxMV053NzJQSjF5MzRlNzhNbXB6RDN2MTNMbFAxallRR0xPQmVIMUVNNGlYc040QVNfZE5xbmdRT2lUZ1gyeS1OanNjY0p0UndqRldQemlGSVRkbUE?oc=5",
-      "published": "2026-12-01",
+      "id": "lead-0d3487474dd420f6",
+      "title": "PODER JUDICIÁRIO DO ESTADO DA BAHIA TRIBUNAL DE JUSTIÇA DO ESTADO DA BAHIA CONCURSO PÚBLICO DE PROVAS E TÍTULOS PARA OUTORGA - UnB",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeU9JbkVOWjdod3dyWlBEdEdkekVRcFZQNHZXZHV1dDhMZ3dMOGZvaHhFSnJKTGkwSEczWU96R2JYemdSUzFkU3VucS1IYnVZZkM0WmY4ZEthZjdscW9qVDctcFk0Vl9WLUJVUFNVS0NFWVJycHY4MXVVZFpvalB6MHJudG13UjNGWWdJbGIzWl9DNlpscnhWNTVYbktTM01rRWFHWWs5SXdWOHBIVTUwTHd4MEp2UWVhZlE5LU5oSTd5TjNXN05DNHpMT1l6UQ?oc=5",
+      "published": "2026-12-02",
       "source": "https://cdn.cebraspe.org.br"
     },
     {
-      "id": "lead-67bd8355d3f3efeb",
-      "title": "Prefeitura de Itupeva vai recorrer de suspensão de concurso público com base em legislação municipal de 2015 - Prefeitura de Itupeva",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdVNMNVFhblF2SDZYSFU0NnRranNQbzlpWEtoN0JiUW5YYVVTa1M2c3IxQ0c0Tmptd2FUTWxiSmdBSFEyeGpHMGhKOV8xVjZsei10ZFpodVBWcmxUSTFuc282Q0FZUWtlb21rQlVwQWNZUHJLZFdwVURXMEJYbEVlajl3UzN1c2lvLUktWlNCajhncVlhQmZoY2VvZEtuVkF6eTNkcmNvZW0tQUh1V2FtdVdzbVlhQU5Xc3Y5UnllQVlZTlpseXdwWWtGOFVydTVhRUdFTGwyXzIxZ3FwYndhWA?oc=5",
-      "published": "2026-12-01",
-      "source": "https://www.itupeva.sp.gov.br"
-    },
-    {
-      "id": "lead-c2f644b8b89ce2a7",
-      "title": "MEC e FNDE abrem inscrições para curso de capacitação para merendeiras — Ministério da Educação - GOV.BR",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYzJOR0ZGVGhlMVhmYkpjRkVKVmdDVnJmQk9jckJhdFF2RlJxOGpUb0xFMXBmRC10M2l6YUNRQWN1bEhhbWZmdkdKNk1lcUoyUHd4T1loZ2pIWlRqV0lxSE5ISmJlN3ZBWTJ6WlZLTGJmckNmWVB0Uy1WVVhJY1NiTFJpY3lmdnAwZi15djJXNzdzNWFxMnZPeHdsaWdjaloyM25sb2V6Q2l0cHdfd0hSU0w0WmZJNzJwbjU1REJDVHk4b1picVpBTjJxVQ?oc=5",
-      "published": "2026-12-01",
-      "source": "https://www.gov.br"
-    },
-    {
-      "id": "lead-8eb686325beca45d",
-      "title": "Cotia abre inscrições para o ‘Programa Mãe Cotiana’ - Prefeitura de Cotia",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9yU2RIdEtxSjFsRXdSN1hYN0I2OTltNUFMcDdoSFNoVUQwUno5UFFSdzlmZTd4SlVUQ2ZxTVRFSjBVUDVOb0ExWEpTQ25tUWdSVDVXcjJUMm8tdEJkWTc0bk5STkphSW95YjVNNFhLbEZZSXkxUzVwdmtwNEpMdDA?oc=5",
-      "published": "2026-12-01",
-      "source": "https://cotia.sp.gov.br"
-    },
-    {
-      "id": "lead-7a2664383e3b4295",
-      "title": "ESTADO DO MARANHÃO PODER JUDICIÁRIO TRIBUNAL DE JUSTIÇA DO ESTADO DO MARANHÃO CONCURSO PÚBLICO PARA O PROVIMENTO DE VAGAS E - UnB",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdEw5NTJjTE8wSW8tWi1SeXJaVzhNdVYwbGMwUVVraDQ0UndGN3k5WlBsaEpFZ2ZaaE9xTjBTSVg1ZGx5QS1iVU9lLVdWVUhKVTlyeDlOYmJ2RlMydXlnTjdsc3dSVkxQQ3JpdUpHclNTUzV1RmsyYWlPckhxSlY0NnZ1VjdlbFA3TEQ5dmFfdXFYQ0lzZm1HbDd3UlNBMnUxam9RU0gwRGdLNGQ1akNLUU5CeGdFbkdvWEJiRkIyQ3ZmM2dfeGZKYQ?oc=5",
-      "published": "2026-11-30",
+      "id": "lead-19e9275b066da679",
+      "title": "EDITAL Nº 23, DE 02 DE DEZEMBRO DE 2026. PODER JUDICIÁRIO DO ESTADO DE RONDÔNIA TRIBUNAL DE JUSTIÇA DE RONDÔNIA (TJRO) VII - UnB",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSWJNc0k5c2FCNmZ3aWVkeGp3NXlZbDVra1NybW54cVZaRlBWcXJoZndOemN6ZXRNV3ZYNkhmN0x6WnB5WC1IQjFtejdIREVxU05PNlhldUw5bGVjdE51WlNoQ1k1S3l3N1M2WmRJT2JQYjJPZHVVMDdUX0VqOXN6TGd1alhXanlfVVN4RUYzcHJGYVNrTDBaTUZVeXYtQnNiZHFRcElxaWtmTU5Rb0lGbDRUZlVPdS0yTUVBaEgyVkhicXg3dE5GN0lrSjJzQQ?oc=5",
+      "published": "2026-12-02",
       "source": "https://cdn.cebraspe.org.br"
+    },
+    {
+      "id": "lead-46fee20ef652ac53",
+      "title": "1 EDITAL DE CONCURSO PÚBLICO Nº 01/2026 PREFEITURA MUNICIPAL DE DUARTINA PROVIMENTO DE CARGOS DE NÍVEL SUPERIOR A ASSOCIAÇÃ - Prefeitura Municipal de Duartina",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUczVqQkhuRGpBY1UtcVJycWhPWDkxamUwMk5YckNZaTNIWFYyN202WGNCVkZkOXFzanZ1ZkRab1NGbE9odl9CSEhyU3VtSUM1SVU3cWpJQjN5V0FUb0lZajF3?oc=5",
+      "published": "2026-12-02",
+      "source": "https://www.duartina.sp.gov.br"
+    },
+    {
+      "id": "lead-79bd2e9a19bfbf5e",
+      "title": "EDITAL NORMATIVO Nº 01/2026 – ABERTURA DAS INSCRIÇÕES - santaluzia.pb.gov.br",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBVZ0s1Uko4cUYxNmhmSFRSbW9sZkpqMU5nekMzTThlUHlLSmxnMmlCV2poSjZfYklQU1NnWFg4anc5eWFuRklVSVctamRMM3VPLUlGSFZfOGNDRXhUckhkQVdZUmtGUTBkaU1NSi1LdXpSeEE3WDFWWUNR?oc=5",
+      "published": "2026-12-02",
+      "source": "https://santaluzia.pb.gov.br"
+    },
+    {
+      "id": "lead-29ee321425227adb",
+      "title": "PREFEITURA DE MONTE MOR ABRE CONCURSO PÚBLICO PARA GUARDA CIVIL - Prefeitura Municipal de Monte Mor",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaEE4SXpLWnlvRFgwYU5vQ1R2TVpfMV90MDZKVFRwRkd0Y0V5eWs3S245ZHVUTVExMG5TM2FrUVhZZWtZRmc3MEZaclFKX0hkSDBJelQxYTJ1dHpob1JIT2ZHcWYyR0dSMDB1UlB2T0ZCMFhmVE0wcmFKcmFVMGFhY0Ztb0NhUUZCTURYM21la19vdGlGSDgtSlRQRlZGcVFaS0Q4ZHgxNHlFSEFMU0VEY3V1YldfNFFCaHk0eg?oc=5",
+      "published": "2026-12-02",
+      "source": "https://www.montemor.sp.gov.br"
+    },
+    {
+      "id": "lead-b0aa8c5c448ac2ac",
+      "title": "ALERJ APROVA PROJETO DA LEI GERAL DO CONCURSO PÚBLICO - Alerj",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE01Y2p0czlJSEhrekE1MkRvZy0tdXpUWm9MbVhGTjhRUFg3ODRCemp1ekRBVlNpVFVfT2hTcmdDN3A2ZVg5Z2hmb3BwQ3E5di1CUl9XV3JYakxOOFNTcDZrSExB?oc=5",
+      "published": "2026-12-02",
+      "source": "https://www.alerj.rj.gov.br"
+    },
+    {
+      "id": "lead-33820ff4dcc5de43",
+      "title": "Prefeitura promove aulão preparatório gratuito para o Concurso Público nº 01/2026 - Prefeitura de Caçapava",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVVNfbUZkM25BMTBuNTA1X2p5Rm5TbGJPTmFSamRsXzkwUF83enpEOTVtUWpKLVhFZExjMVBYN3BRejhkQjRTa0JraFlQbm5UOUhBczh4YmsyZW82Sl9pQ290UzhEVWwtNWF5a2Q5MUlNbERJdkliMW1Xb0ZuallWU1YzR3dxd0RoNTctTWhUY0IwVEdZWDFSQjVQY0V4MDF5WVFHazdJV0ZVb1RpUC1KTkJJTkZERGZJeGptaGh3?oc=5",
+      "published": "2026-12-02",
+      "source": "https://cacapava.sp.gov.br"
     }
   ]
 }
