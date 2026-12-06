@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "verifiedAt": "2026-10-15",
-  "generatedAt": "2026-12-06T02:26:05.936Z",
+  "generatedAt": "2026-12-06T17:58:39.159Z",
   "status": "curated_schedule",
   "discoveryStatus": "ok",
   "curationNote": "Registros selecionados manualmente a partir de páginas e editais da banca Cebraspe, consultados em 15/10/2026. Alterações posteriores exigem nova verificação.",
@@ -88,6 +88,13 @@
       "id": "lead-113a25b9297e31bc",
       "title": "CONTROLADORIA-GERAL DA UNIÃO (CGU) CONCURSO PÚBLICO PARA O PROVIMENTO DE VAGAS E A FORMAÇÃO DE CADASTRO DE RESERVA EM CARGOS - UnB",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQblVpck5ZVTRIYkJod0FoNW1VVE1HdFpUYWQ0THFKSjhJS1VLR3JqY2Q0VEFrNXJzRnZpM0VDTGV5aE5uMDNoRDNBNC1nZDlCQUFlZFdHS3E5Wk1SckIxdmIxNXM4YS04WWN3UjNyYlZNZGxMV053NzJQSjF5MzRlNzhNbXB6RDN2MTNMbFAxallRR0xPQmVIMUVNNGlYc040QVNfZE5xbmdRT2lUZ1gyeS1OanNjY0p0UndqRldQemlGSVRkbUE?oc=5",
+      "published": "2026-12-06",
+      "source": "https://cdn.cebraspe.org.br"
+    },
+    {
+      "id": "lead-b0f9e41f772269bb",
+      "title": "SECRETARIA DE ESTADO DA ADMINISTRAÇÃO DO MARANHÃO (SEAD/MA) POLÍCIA CIVIL DO MARANHÃO (PCMA) CONCURSO PÚBLICO PARA O PRO - UnB",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZk55eGNocXlPTDYyd0xwVVVBQUZDaE9YVlBKRVNxbk8zalVtLWZkTUM4dzdVbWRHTlR4dl9Ib2dnVXFZN3JUR0dYT1NNQTFtdDhGTjBOTFJqdkliQjZsTDI4OWR4WWtpcG1oY2tMREhGZjl3X0Y0WnFCQUQzN1h4TXFCZG4wUG5Gb3prcTNDZW5yc1lkT2hzV3k5bFI0SzA4MzI1dTVfdzRjc1JFV3RLRDVaYjJ6V3pQTnl5MGFJbjVpWWdHYzEtWEg5aVFJdw?oc=5",
       "published": "2026-12-05",
       "source": "https://cdn.cebraspe.org.br"
     },
@@ -127,9 +134,30 @@
       "source": "https://www.saolourencodosul.rs.gov.br"
     },
     {
+      "id": "lead-b9a61f35f9eb1bfc",
+      "title": "Notícia - Prefeitura de Novo Cabrais abre inscrições para Concurso Público - Prefeitura Municipal de Novo Cabrais",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSHJYTHlKR3FqdWRWVVpZVkdwQWEzUnFoWXpPbGc4eTdNZkJGVVREeHNSeUtHSkY1dEU4SVRqb0NnRktva0djVG13UEhaLTV3N21pRnl4TmFyQmhOVGpzQmlmVnFBbXYwSFMyLXMwb3ptSS1qZDdEOTRBTFhrQl8waWt5cHdRb2pTWVRXcHpxdFEzbUdQWUVOdDZPb2xyVjhxWEU3bmwzNjFVU0JtalZXWVpR?oc=5",
+      "published": "2026-12-04",
+      "source": "https://www.novocabrais.rs.gov.br"
+    },
+    {
       "id": "lead-61977f97370a600e",
       "title": "SERVIÇO FEDERAL DE PROCESSAMENTO DE DADOS – SERPRO CONCURSO PÚBLICO PARA O PREENCHIMENTO DE VAGAS E A FORMAÇÃODE CADASTRO - UnB",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTHVnRV9rRnlqTkZzUm1KeDYzV25KUU45czltNFhzRnczQ19LWlczYW5QcFJaRjVYcjVzQUowa2xSdjNzd29PbjFRblpLM25FZG10aFBGMFcxdkV1UzJrc3VaVHM3UERORkFVeXpta3dEMXB4NEN5eGJfR3d6QWppSmRSYlNwZWN0a0dodDNjWEVPc0RUWTBHZFNnRmJaRTlfZFR3cmhFWmF6UmliUXpYcUVLQ1VuWHVfTE5rV3dsUWlKRjA?oc=5",
+      "published": "2026-12-03",
+      "source": "https://cdn.cebraspe.org.br"
+    },
+    {
+      "id": "lead-a66c37d049b9366c",
+      "title": "TRIBUNAL DE CONTAS DO ESTADO DO ACRE (TCE/AC) CONCURSO PÚBLICO PARA O PROVIMENTO DE VAGA E PARA A FORMAÇÃO DE CADASTRO DE RES - UnB",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSHFfalh1TDlSOHBqdGJaM1d3WTRjM1JGcnEzall5eWJBWTNUUFVmWFR4SmFUU3A4YkIzcm1tNHNvVW15LUNQSEZaN2VsRFhEQ3lQbEJkT1pDWjdLYzZIZUFmemJLblE4Z21RSzF0c05RYVZ6bExPZmcwY0dodWlLMGVYTVNkclJkLUZNX3FEY1FULXBCMEJvYTg5MXdjNUNvLXNOSy02UVVaWkE1NUNWMjJPdlRRTlpfTUZtUWZDcmU0SlE?oc=5",
+      "published": "2026-12-03",
+      "source": "https://cdn.cebraspe.org.br"
+    },
+    {
+      "id": "lead-e668ce8bd2125dd2",
+      "title": "TRIBUNAL DE CONTAS DO ESTADO DO ACRE (TCE/AC) CONCURSO PÚBLICO PARA O PROVIMENTO DE VAGA E PARA A FORMAÇÃO DE CADASTRO DE RES - UnB",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOckZXSHVtdnpYNUltd3RwUjRwQ2VrdlB0VnliY1FKZk5PWFpneXpsVUUxMXdKT3VCVjluZnJPLTVZV3lEbVhBa19uWXBrcGhqSU5UZl83Q0hlRExOSTVHM045NURGcENOYzJZQ1ZucmFEV1lscXUtNnBfajlzVWZXdzg5WlEtNExBQUNvTTFub2Q4N0dmdzVLY2tsZ05uaDNlak9HNTNzSEVucmxtOGpfUE00ZmNycjFEVmJWdE94TVZDZWs?oc=5",
       "published": "2026-12-03",
       "source": "https://cdn.cebraspe.org.br"
     },
@@ -155,30 +183,9 @@
       "source": "https://www.doe.sp.gov.br"
     },
     {
-      "id": "lead-a66c37d049b9366c",
-      "title": "TRIBUNAL DE CONTAS DO ESTADO DO ACRE (TCE/AC) CONCURSO PÚBLICO PARA O PROVIMENTO DE VAGA E PARA A FORMAÇÃO DE CADASTRO DE RES - UnB",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSHFfalh1TDlSOHBqdGJaM1d3WTRjM1JGcnEzall5eWJBWTNUUFVmWFR4SmFUU3A4YkIzcm1tNHNvVW15LUNQSEZaN2VsRFhEQ3lQbEJkT1pDWjdLYzZIZUFmemJLblE4Z21RSzF0c05RYVZ6bExPZmcwY0dodWlLMGVYTVNkclJkLUZNX3FEY1FULXBCMEJvYTg5MXdjNUNvLXNOSy02UVVaWkE1NUNWMjJPdlRRTlpfTUZtUWZDcmU0SlE?oc=5",
-      "published": "2026-12-03",
-      "source": "https://cdn.cebraspe.org.br"
-    },
-    {
-      "id": "lead-e668ce8bd2125dd2",
-      "title": "TRIBUNAL DE CONTAS DO ESTADO DO ACRE (TCE/AC) CONCURSO PÚBLICO PARA O PROVIMENTO DE VAGA E PARA A FORMAÇÃO DE CADASTRO DE RES - UnB",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOckZXSHVtdnpYNUltd3RwUjRwQ2VrdlB0VnliY1FKZk5PWFpneXpsVUUxMXdKT3VCVjluZnJPLTVZV3lEbVhBa19uWXBrcGhqSU5UZl83Q0hlRExOSTVHM045NURGcENOYzJZQ1ZucmFEV1lscXUtNnBfajlzVWZXdzg5WlEtNExBQUNvTTFub2Q4N0dmdzVLY2tsZ05uaDNlak9HNTNzSEVucmxtOGpfUE00ZmNycjFEVmJWdE94TVZDZWs?oc=5",
-      "published": "2026-12-03",
-      "source": "https://cdn.cebraspe.org.br"
-    },
-    {
       "id": "lead-c846f73b658b2669",
       "title": "CONTROLADORIA-GERAL DA UNIÃO (CGU) CONCURSO PÚBLICO PARA O PROVIMENTO DE VAGAS E A FORMAÇÃO DE CADASTRO DE RESERVA EM CARGOS - UnB",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMlhrUndRaUZZV3hxZG5mck13N3VtMy1KUEZfSXZKWU5hX3BQczR2MEFyOGlBVWtIS1liMlhPU0czbGNqRS1Wc2VNMktSdVgwOW54eUZuMXJzUEFCdzlFcWNwallNdHBmX1FQVHRmOTVxTVM1MTNtZlE4SDFSWEYwdk9sQU9yVGZxcTRLMGtZUlM1Y0tCZlB5RmVTQVI4LXhyUjVBaTUwNGVKbGdaQlo0LTJPYkVsWnFqaGJLc2lSU2RBcGVJYkE?oc=5",
-      "published": "2026-12-02",
-      "source": "https://cdn.cebraspe.org.br"
-    },
-    {
-      "id": "lead-0d3487474dd420f6",
-      "title": "PODER JUDICIÁRIO DO ESTADO DA BAHIA TRIBUNAL DE JUSTIÇA DO ESTADO DA BAHIA CONCURSO PÚBLICO DE PROVAS E TÍTULOS PARA OUTORGA - UnB",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeU9JbkVOWjdod3dyWlBEdEdkekVRcFZQNHZXZHV1dDhMZ3dMOGZvaHhFSnJKTGkwSEczWU96R2JYemdSUzFkU3VucS1IYnVZZkM0WmY4ZEthZjdscW9qVDctcFk0Vl9WLUJVUFNVS0NFWVJycHY4MXVVZFpvalB6MHJudG13UjNGWWdJbGIzWl9DNlpscnhWNTVYbktTM01rRWFHWWs5SXdWOHBIVTUwTHd4MEp2UWVhZlE5LU5oSTd5TjNXN05DNHpMT1l6UQ?oc=5",
       "published": "2026-12-02",
       "source": "https://cdn.cebraspe.org.br"
     },
@@ -188,13 +195,6 @@
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSWJNc0k5c2FCNmZ3aWVkeGp3NXlZbDVra1NybW54cVZaRlBWcXJoZndOemN6ZXRNV3ZYNkhmN0x6WnB5WC1IQjFtejdIREVxU05PNlhldUw5bGVjdE51WlNoQ1k1S3l3N1M2WmRJT2JQYjJPZHVVMDdUX0VqOXN6TGd1alhXanlfVVN4RUYzcHJGYVNrTDBaTUZVeXYtQnNiZHFRcElxaWtmTU5Rb0lGbDRUZlVPdS0yTUVBaEgyVkhicXg3dE5GN0lrSjJzQQ?oc=5",
       "published": "2026-12-02",
       "source": "https://cdn.cebraspe.org.br"
-    },
-    {
-      "id": "lead-46fee20ef652ac53",
-      "title": "1 EDITAL DE CONCURSO PÚBLICO Nº 01/2026 PREFEITURA MUNICIPAL DE DUARTINA PROVIMENTO DE CARGOS DE NÍVEL SUPERIOR A ASSOCIAÇÃ - Prefeitura Municipal de Duartina",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUczVqQkhuRGpBY1UtcVJycWhPWDkxamUwMk5YckNZaTNIWFYyN202WGNCVkZkOXFzanZ1ZkRab1NGbE9odl9CSEhyU3VtSUM1SVU3cWpJQjN5V0FUb0lZajF3?oc=5",
-      "published": "2026-12-02",
-      "source": "https://www.duartina.sp.gov.br"
     }
   ]
 }
