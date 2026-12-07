@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "verifiedAt": "2026-10-15",
-  "generatedAt": "2026-12-06T17:58:39.159Z",
+  "generatedAt": "2026-12-07T02:39:57.112Z",
   "status": "curated_schedule",
   "discoveryStatus": "ok",
   "curationNote": "Registros selecionados manualmente a partir de páginas e editais da banca Cebraspe, consultados em 15/10/2026. Alterações posteriores exigem nova verificação.",
@@ -88,8 +88,15 @@
       "id": "lead-113a25b9297e31bc",
       "title": "CONTROLADORIA-GERAL DA UNIÃO (CGU) CONCURSO PÚBLICO PARA O PROVIMENTO DE VAGAS E A FORMAÇÃO DE CADASTRO DE RESERVA EM CARGOS - UnB",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQblVpck5ZVTRIYkJod0FoNW1VVE1HdFpUYWQ0THFKSjhJS1VLR3JqY2Q0VEFrNXJzRnZpM0VDTGV5aE5uMDNoRDNBNC1nZDlCQUFlZFdHS3E5Wk1SckIxdmIxNXM4YS04WWN3UjNyYlZNZGxMV053NzJQSjF5MzRlNzhNbXB6RDN2MTNMbFAxallRR0xPQmVIMUVNNGlYc040QVNfZE5xbmdRT2lUZ1gyeS1OanNjY0p0UndqRldQemlGSVRkbUE?oc=5",
-      "published": "2026-12-06",
+      "published": "2026-12-07",
       "source": "https://cdn.cebraspe.org.br"
+    },
+    {
+      "id": "lead-48bb1ce641408a2e",
+      "title": "Prefeitura de Manaus realiza aplicação das provas do concurso público da Manausprev com mais de 18 mil inscritos - Prefeitura de Manaus",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTmdkN05pUmdrRVU5RjJFTkhPaGtDME10bWhvZVp0eHJSWkhlUmxrUGVJbzZHWDlPR1dJMlNZbmg1NTVhU2pRWGxkZ3kwd1NaR3QyT1l5bnFVeW1nUUtoWGtRME9MZ3RSdU5GbEt4Wk9pU0tvbHRQcXBvbE9TUkpfeUUtSQ?oc=5",
+      "published": "2026-12-06",
+      "source": "https://www.manaus.am.gov.br"
     },
     {
       "id": "lead-b0f9e41f772269bb",
@@ -120,6 +127,13 @@
       "source": "https://santaluzia.pb.gov.br"
     },
     {
+      "id": "lead-77aa9b332445785e",
+      "title": "Concurso Público para Escrivão e Inspetor de Polícia (2025) - Polícia Civil RS",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43SFlOMjNIR2I2RWJObENDYVBxdVlhRGFLZUFNS1BUdG1GTkF5NGw4cEFDWU1UeGRDRzNCZEZzUlYtWVhYdmFyMEZOMXlxVGtWdWU4Unc5MG92VjItd21YZ1JBRE8zZG02WGUwcUw1WDNndXVEdmtCaVI5OA?oc=5",
+      "published": "2026-12-04",
+      "source": "https://www.pc.rs.gov.br"
+    },
+    {
       "id": "lead-6e02332d113800f1",
       "title": "Concurso da Manausprev reúne 18,9 mil candidatos para provas neste domingo - Prefeitura de Manaus",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTTlwTk5LMlVEa1NUNTcxNld0bkMtc2lVWS1IcUpGNlEwbXVJZ2J1V1VFdTlINEpueTNIdUJzWHJwQWRCTnR4NjU4RUhVNzRfTTRjSm11VTIzY1FpXy1XZEhheEhHZFYxS1FjajBoeFpPZUF6VU51YjR1WTRoQjFyT3pfRjdyYTVhTGtaRlhjV2lwQnM?oc=5",
@@ -132,6 +146,13 @@
       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUUFHM2tndkIyZEc3WFV3cWtacWliNXd0cUVvRTByMlkxZGlSMnM4dExndGpGUmxidnNzblUwcnBtbzAwUEVEcVd2ZnZMTWlnWEo5NmJmUWdhQnNKWkh3Qm1MWFNJQldBcXg4OERVbUIwdGk4ZlJ0SGdBN1lZajJ5R3JkUUhtMTlZdWZMQlVmMXliaEQtUjREYlZ1bEllNk1vWkgyWEVNZExqWWczRGxqR1VVOF9lN2dnNkZCNkVoNnhfODBWcjRrN3NlV3BONHNibTdpTXczOU5DcGpLVTZ5R25wNktaZE40eVhldl9xcllIYS1iSHgxQUk2Ym02b3BZ?oc=5",
       "published": "2026-12-04",
       "source": "https://www.saolourencodosul.rs.gov.br"
+    },
+    {
+      "id": "lead-c4bb8a147aa7e8ae",
+      "title": "Notícia - Prefeitura de Taquarituba abre novo Concurso Público com salários de até R$ 22,5 mil - Prefeitura Municipal de Taquarituba",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbkJIZzdEc21rOXBJaGp5RE1ZVUhKcmlPUnpmQlFneGZiZzFQQnRXT2pqTVVYM05TVWdDNkc5b2hkNFV4NEdPdGJ6Wkx6Sk5ZbE5iUlI1Rk1XbFlHekwwRXJ4WHJka18zM2RLUlpvUUtQUW96Rjd0cTZ1TDRGU1l0TzZ5RDBGU0tnS0xWNnlicTktZ0EyLUs5aVFNODV3TzFYQkN2WTVES1pPRkxaUUVVa0JKcVV5bHV6R2dteVZod1lpVjc1YmwwU1N3?oc=5",
+      "published": "2026-12-04",
+      "source": "https://www.taquarituba.sp.gov.br"
     },
     {
       "id": "lead-b9a61f35f9eb1bfc",
@@ -174,27 +195,6 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tTlpmQUl3OEJTUFZJZnN0cnd3MmVoZVpqby1oRHRsdHY0RDRqdXUtOWo5REZ2UUxTdTZ1OUpZeGVQNjQ4dWNNRFAzVFhnUm9KT0V1bWVPZVI3bHc?oc=5",
       "published": "2026-12-03",
       "source": "https://www.portovelho.ro.gov.br"
-    },
-    {
-      "id": "lead-71ee61f55ca6dbb5",
-      "title": "CONCURSO Nº 13.01, DE 2 DE DEZEMBRO DE 2026 - Diário Oficial do Estado de São Paulo",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWjZaUWQtcGFyWTY3OGpUaFJVemttNXJ1WTNVWHp2Qzhmd3VtMld5NEoybFdUMWtNZXVjN0xsR1BGNkNQLW1mWThZN005LWNKM2dKd1lWME45VjhlQWt5N3VDSFpGMUNrQkFicXhBVllFR3NLcnZibmpSOG5mSnVWWmVlNTg1eFpGZVpMRHN4NnJFM2t0NktjYTNiTjhHMGlTTGZMeFpPNmNkZnVqOE82TVFWMVNRa0xORVNmS2NSRDlFMkRtbXZ4T2hyeC1BemxJU2JycEVadzVRU3FFOEE?oc=5",
-      "published": "2026-12-03",
-      "source": "https://www.doe.sp.gov.br"
-    },
-    {
-      "id": "lead-c846f73b658b2669",
-      "title": "CONTROLADORIA-GERAL DA UNIÃO (CGU) CONCURSO PÚBLICO PARA O PROVIMENTO DE VAGAS E A FORMAÇÃO DE CADASTRO DE RESERVA EM CARGOS - UnB",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMlhrUndRaUZZV3hxZG5mck13N3VtMy1KUEZfSXZKWU5hX3BQczR2MEFyOGlBVWtIS1liMlhPU0czbGNqRS1Wc2VNMktSdVgwOW54eUZuMXJzUEFCdzlFcWNwallNdHBmX1FQVHRmOTVxTVM1MTNtZlE4SDFSWEYwdk9sQU9yVGZxcTRLMGtZUlM1Y0tCZlB5RmVTQVI4LXhyUjVBaTUwNGVKbGdaQlo0LTJPYkVsWnFqaGJLc2lSU2RBcGVJYkE?oc=5",
-      "published": "2026-12-02",
-      "source": "https://cdn.cebraspe.org.br"
-    },
-    {
-      "id": "lead-19e9275b066da679",
-      "title": "EDITAL Nº 23, DE 02 DE DEZEMBRO DE 2026. PODER JUDICIÁRIO DO ESTADO DE RONDÔNIA TRIBUNAL DE JUSTIÇA DE RONDÔNIA (TJRO) VII - UnB",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSWJNc0k5c2FCNmZ3aWVkeGp3NXlZbDVra1NybW54cVZaRlBWcXJoZndOemN6ZXRNV3ZYNkhmN0x6WnB5WC1IQjFtejdIREVxU05PNlhldUw5bGVjdE51WlNoQ1k1S3l3N1M2WmRJT2JQYjJPZHVVMDdUX0VqOXN6TGd1alhXanlfVVN4RUYzcHJGYVNrTDBaTUZVeXYtQnNiZHFRcElxaWtmTU5Rb0lGbDRUZlVPdS0yTUVBaEgyVkhicXg3dE5GN0lrSjJzQQ?oc=5",
-      "published": "2026-12-02",
-      "source": "https://cdn.cebraspe.org.br"
     }
   ]
 }
