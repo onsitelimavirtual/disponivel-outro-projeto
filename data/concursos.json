@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "verifiedAt": "2026-10-15",
-  "generatedAt": "2026-12-07T02:39:57.112Z",
+  "generatedAt": "2026-12-07T22:59:57.650Z",
   "status": "curated_schedule",
   "discoveryStatus": "ok",
   "curationNote": "Registros selecionados manualmente a partir de páginas e editais da banca Cebraspe, consultados em 15/10/2026. Alterações posteriores exigem nova verificação.",
@@ -92,6 +92,41 @@
       "source": "https://cdn.cebraspe.org.br"
     },
     {
+      "id": "lead-4afa7e530bb811cb",
+      "title": "Primeiro dia do concurso da Prefeitura de Curitiba leva 12,8 mil candidatos aos locais de prova - Prefeitura de Curitiba",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRWg0OXBBeklBdThLZlQ3TWpoQ1hkMjdLOWVEaFhyWUZqbVY4a2FUUlpyU3VMMnhRa0puME4zYnpwQkh1NV9kM0tKY0xfMGsyZ1hieFlnT1cwUEEyRVIwZWxzbFZuSEdKRGFfLU1VSEtlTFcwcjRZOWhjLXE4RC03UVdkbWNobTNrVHVNYTgzVENVdF9nN2poMjAxUGFKS283M2ZGX0pfTGVZckhXSnJoTTZlT0RVaEU1a3V0R1VnREh2elVlWmFCUWNCdms2REF6VjRDMEFHMA?oc=5",
+      "published": "2026-12-07",
+      "source": "https://www.curitiba.pr.gov.br"
+    },
+    {
+      "id": "lead-406c2d0de3433d4d",
+      "title": "Concurso Público 02/2025 PMC/CAMARA - Convcação para nomeação/posse (CAMARA MUNICIPAL DE CATALÃO) - Prefeitura Municipal de Catalão",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRHNWTGcyVkpOeDY0aDQxdHZ6U1VfZmJzZ0FMSzg1VVNlU3hxYjducG91Smw4d1h6OFY4NFhnM2Z5MW5fWk5NdnpKU3gtMlpib0Voa3d6aExkYkVnaGRIdmRrZW1lZ0haRThNZHJDZ1VhM1FGRHZ1QWZyaXlqVm42dE5neVUtTmZYSTlNUGQxMDhFemJ1LUw0dmI5Ync4cnhGU0V1WnJmQ29mdHBWNFViVUhuLWN1Z1RBYk1DMWM0MklHVkVLVWYybFEyMTdtcW9zYTIxcDZR?oc=5",
+      "published": "2026-12-07",
+      "source": "https://www.catalao.go.gov.br"
+    },
+    {
+      "id": "lead-4c103ffecef2a257",
+      "title": "1 EDITAL DE DIVULGAÇÃO DOS RECURSOS DAS SOLICITAÇÕES DE ISENÇÃO CONCURSO PÚBLICO - 003/2026 O Município da Estância Bal - Município de Praia Grande",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GUU5Da1FGSnZCa19MdmtWM0V1azMwZFB5Y3lHQTZtTXBVOWFyRkNjY2JXaGVLNE95eG9WQ0FpMFhFSG9hV3BvbTFXcEJBSFFqRHR4WUxUb3V4WkNhRXR6S2ZNZTczNWhtSy1mZg?oc=5",
+      "published": "2026-12-07",
+      "source": "https://www.praiagrande.sp.gov.br"
+    },
+    {
+      "id": "lead-c2c532e5a9820d6a",
+      "title": "SMECD divulga classificação das inscrições, lista de contemplados e lista de espera para a etapa... - São Lourenço do Sul",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUUFHM2tndkIyZEc3WFV3cWtacWliNXd0cUVvRTByMlkxZGlSMnM4dExndGpGUmxidnNzblUwcnBtbzAwUEVEcVd2ZnZMTWlnWEo5NmJmUWdhQnNKWkh3Qm1MWFNJQldBcXg4OERVbUIwdGk4ZlJ0SGdBN1lZajJ5R3JkUUhtMTlZdWZMQlVmMXliaEQtUjREYlZ1bEllNk1vWkgyWEVNZExqWWczRGxqR1VVOF9lN2dnNkZCNkVoNnhfODBWcjRrN3NlV3BONHNibTdpTXczOU5DcGpLVTZ5R25wNktaZE40eVhldl9xcllIYS1iSHgxQUk2Ym02b3BZ?oc=5",
+      "published": "2026-12-07",
+      "source": "https://www.saolourencodosul.rs.gov.br"
+    },
+    {
+      "id": "lead-3f1c05219951fe09",
+      "title": "Prefeitura de São Francisco de Goiás abre inscrições para Concurso Público com 86 vagas imediatas - Prefeitura de São Francisco de Goiás",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObTJOWEp1TC14VzFUWlJnUk9BOXB4MUYwTHFHbHZRWGNmX0pQQzFENkV3QlcxYmFPMm1kQVZ0RW5jWTA2bjJQbjU0ZzFxNS1XYTFTSWo0VnBrQ3JPY1FwZE9oY2d1a1ZoWjg2TUlZZmNEM1BZMXNXQ19uUHdNX2VQM3FDcWlBbUNVN1ViMGM3eGpHb0U4OGhMMU5hdDBxNTN6a1FrU1pvdzI4M2hCb21uSWJ1RUEwc052R2V5S1hOa2VlN3Q2bzd2cGdzMjJmVGZzU1E?oc=5",
+      "published": "2026-12-07",
+      "source": "https://saofranciscodegoias.go.gov.br"
+    },
+    {
       "id": "lead-48bb1ce641408a2e",
       "title": "Prefeitura de Manaus realiza aplicação das provas do concurso público da Manausprev com mais de 18 mil inscritos - Prefeitura de Manaus",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTmdkN05pUmdrRVU5RjJFTkhPaGtDME10bWhvZVp0eHJSWkhlUmxrUGVJbzZHWDlPR1dJMlNZbmg1NTVhU2pRWGxkZ3kwd1NaR3QyT1l5bnFVeW1nUUtoWGtRME9MZ3RSdU5GbEt4Wk9pU0tvbHRQcXBvbE9TUkpfeUUtSQ?oc=5",
@@ -106,11 +141,32 @@
       "source": "https://cdn.cebraspe.org.br"
     },
     {
+      "id": "lead-ab22503a0c3a34c9",
+      "title": "PREFEITURA DE SANTA LUZIA SECRETARIA MUNICIPAL DE EDUCAÇÃO EDITAL N°03/2026 - Prefeitura de Santa Luzia",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOEZEeDluVGZmSDR1U0RvSFphdTNsMFN5bElseDhaRy1zS3JPbEdJT0Jad2pqZENHb0xvLTR3WXRSakx5LS1QaFM1N0pvaWVCSmRfNnhTSXRNcnF6YWJxcVV1SkZFN1B5S0VTeV90bDZXVXNMcEF0OWFjcXVieEpZSnl0YVVJV0xrN0pnTDZHbGhjZE5qVjNkeHdDcWdtV0taRVZ0VVVicFQzc2NjY2c?oc=5",
+      "published": "2026-12-05",
+      "source": "https://www.santaluzia.mg.gov.br"
+    },
+    {
       "id": "lead-d57b65125a144f91",
       "title": "PREFEITURA DE SANTA LUZIA SECRETARIA MUNICIPAL DE EDUCAÇÃO EDITAL N°03/2026 - DOESL – SANTA LUZIA",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZEVWclBITzhxX2RKRkdyTFRBeTFNdW5Ka2tCbGo3QnFqc1FPMl9hQUI1NnBtcGJYOEhxcndDck5CVjg0SDg2NGtOZDF2MWR4Rk5zNTk4N0dTckRBbUNpR2FxME55VFdPbE9HTGVja2x3cENKVnIwVVlEQUlQWmZIa2prTDJlaGlIUVpjUWhfWS1SLWNuU0FweVhUUEt3NGUwUkNhR0ZtVmtQUHpBa09oMw?oc=5",
       "published": "2026-12-05",
       "source": "https://dom.santaluzia.mg.gov.br"
+    },
+    {
+      "id": "lead-c6fd80b7924e3c43",
+      "title": "TRIBUNAL DE CONTAS DO ESTADO DO MARANHÃO (TCE/MA) CONCURSO PÚBLICO PARA O PROVIMENTO DE VAGAS EM CARGOS DE NÍVEL SUPERIOR E D - UnB",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSFh6a2RPUExpWlY2X0xzQzI2eDJiQnB1LXVqcXZGYUltZVlMODNOaGpRZjNEbWZ0c1F1RllpZ1QxY3U4bTZSSi1zTFhBR0xHdks5dl9DQzdWamtXelBIYTNtLXFFcEtyczhsbk5CWXVRel9GZV92YWltakRUSzRYNG0tLUwzZVlmZmpyVUZ4UDloWks4TXp0cHp4b1U4T21DMjhDeWhRNWdwNVZNV3dOVGczZjVPaWx4LUdIT3ZmWkVWV28?oc=5",
+      "published": "2026-12-04",
+      "source": "https://cdn.cebraspe.org.br"
+    },
+    {
+      "id": "lead-131ac4d1f3135624",
+      "title": "CONTROLADORIA-GERAL DA UNIÃO (CGU) CONCURSO PÚBLICO PARA O PROVIMENTO DE VAGAS E A FORMAÇÃO DE CADASTRO DE RESERVA EM CARGOS - UnB",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPekVuZXVVeWtHektKU0hpTTQzNy1wSk5fUzd0c29PLWlmc1Zsa0xQRFQ2RDA3cUdNenVrX1o3cGR0aTBaNHpRVjhWSDU2OU41dGNuVGZSU1hSR05MZE1OYjR0MmYzc2piS0hGMkN2R2ZYMllkMVNzVk5Fd1VfcnJnQ2ZBOHphcEdyaVRnaEJTZ1hZUGhBNWFQRTFNZlhodVJNQ3hJNnQ0X2Z4UjliNW1YcnZtX1R3S3B0SFpQQlN4YVQ1TXFEREE?oc=5",
+      "published": "2026-12-04",
+      "source": "https://cdn.cebraspe.org.br"
     },
     {
       "id": "lead-ce34af9c5bd5ce62",
@@ -127,13 +183,6 @@
       "source": "https://santaluzia.pb.gov.br"
     },
     {
-      "id": "lead-77aa9b332445785e",
-      "title": "Concurso Público para Escrivão e Inspetor de Polícia (2025) - Polícia Civil RS",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43SFlOMjNIR2I2RWJObENDYVBxdVlhRGFLZUFNS1BUdG1GTkF5NGw4cEFDWU1UeGRDRzNCZEZzUlYtWVhYdmFyMEZOMXlxVGtWdWU4Unc5MG92VjItd21YZ1JBRE8zZG02WGUwcUw1WDNndXVEdmtCaVI5OA?oc=5",
-      "published": "2026-12-04",
-      "source": "https://www.pc.rs.gov.br"
-    },
-    {
       "id": "lead-6e02332d113800f1",
       "title": "Concurso da Manausprev reúne 18,9 mil candidatos para provas neste domingo - Prefeitura de Manaus",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTTlwTk5LMlVEa1NUNTcxNld0bkMtc2lVWS1IcUpGNlEwbXVJZ2J1V1VFdTlINEpueTNIdUJzWHJwQWRCTnR4NjU4RUhVNzRfTTRjSm11VTIzY1FpXy1XZEhheEhHZFYxS1FjajBoeFpPZUF6VU51YjR1WTRoQjFyT3pfRjdyYTVhTGtaRlhjV2lwQnM?oc=5",
@@ -141,60 +190,11 @@
       "source": "https://www.manaus.am.gov.br"
     },
     {
-      "id": "lead-c2c532e5a9820d6a",
-      "title": "SMECD divulga classificação das inscrições, lista de contemplados e lista de espera para a etapa... - São Lourenço do Sul",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUUFHM2tndkIyZEc3WFV3cWtacWliNXd0cUVvRTByMlkxZGlSMnM4dExndGpGUmxidnNzblUwcnBtbzAwUEVEcVd2ZnZMTWlnWEo5NmJmUWdhQnNKWkh3Qm1MWFNJQldBcXg4OERVbUIwdGk4ZlJ0SGdBN1lZajJ5R3JkUUhtMTlZdWZMQlVmMXliaEQtUjREYlZ1bEllNk1vWkgyWEVNZExqWWczRGxqR1VVOF9lN2dnNkZCNkVoNnhfODBWcjRrN3NlV3BONHNibTdpTXczOU5DcGpLVTZ5R25wNktaZE40eVhldl9xcllIYS1iSHgxQUk2Ym02b3BZ?oc=5",
+      "id": "lead-77aa9b332445785e",
+      "title": "Concurso Público para Escrivão e Inspetor de Polícia (2025) - Polícia Civil RS",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43SFlOMjNIR2I2RWJObENDYVBxdVlhRGFLZUFNS1BUdG1GTkF5NGw4cEFDWU1UeGRDRzNCZEZzUlYtWVhYdmFyMEZOMXlxVGtWdWU4Unc5MG92VjItd21YZ1JBRE8zZG02WGUwcUw1WDNndXVEdmtCaVI5OA?oc=5",
       "published": "2026-12-04",
-      "source": "https://www.saolourencodosul.rs.gov.br"
-    },
-    {
-      "id": "lead-c4bb8a147aa7e8ae",
-      "title": "Notícia - Prefeitura de Taquarituba abre novo Concurso Público com salários de até R$ 22,5 mil - Prefeitura Municipal de Taquarituba",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbkJIZzdEc21rOXBJaGp5RE1ZVUhKcmlPUnpmQlFneGZiZzFQQnRXT2pqTVVYM05TVWdDNkc5b2hkNFV4NEdPdGJ6Wkx6Sk5ZbE5iUlI1Rk1XbFlHekwwRXJ4WHJka18zM2RLUlpvUUtQUW96Rjd0cTZ1TDRGU1l0TzZ5RDBGU0tnS0xWNnlicTktZ0EyLUs5aVFNODV3TzFYQkN2WTVES1pPRkxaUUVVa0JKcVV5bHV6R2dteVZod1lpVjc1YmwwU1N3?oc=5",
-      "published": "2026-12-04",
-      "source": "https://www.taquarituba.sp.gov.br"
-    },
-    {
-      "id": "lead-b9a61f35f9eb1bfc",
-      "title": "Notícia - Prefeitura de Novo Cabrais abre inscrições para Concurso Público - Prefeitura Municipal de Novo Cabrais",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSHJYTHlKR3FqdWRWVVpZVkdwQWEzUnFoWXpPbGc4eTdNZkJGVVREeHNSeUtHSkY1dEU4SVRqb0NnRktva0djVG13UEhaLTV3N21pRnl4TmFyQmhOVGpzQmlmVnFBbXYwSFMyLXMwb3ptSS1qZDdEOTRBTFhrQl8waWt5cHdRb2pTWVRXcHpxdFEzbUdQWUVOdDZPb2xyVjhxWEU3bmwzNjFVU0JtalZXWVpR?oc=5",
-      "published": "2026-12-04",
-      "source": "https://www.novocabrais.rs.gov.br"
-    },
-    {
-      "id": "lead-61977f97370a600e",
-      "title": "SERVIÇO FEDERAL DE PROCESSAMENTO DE DADOS – SERPRO CONCURSO PÚBLICO PARA O PREENCHIMENTO DE VAGAS E A FORMAÇÃODE CADASTRO - UnB",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTHVnRV9rRnlqTkZzUm1KeDYzV25KUU45czltNFhzRnczQ19LWlczYW5QcFJaRjVYcjVzQUowa2xSdjNzd29PbjFRblpLM25FZG10aFBGMFcxdkV1UzJrc3VaVHM3UERORkFVeXpta3dEMXB4NEN5eGJfR3d6QWppSmRSYlNwZWN0a0dodDNjWEVPc0RUWTBHZFNnRmJaRTlfZFR3cmhFWmF6UmliUXpYcUVLQ1VuWHVfTE5rV3dsUWlKRjA?oc=5",
-      "published": "2026-12-03",
-      "source": "https://cdn.cebraspe.org.br"
-    },
-    {
-      "id": "lead-a66c37d049b9366c",
-      "title": "TRIBUNAL DE CONTAS DO ESTADO DO ACRE (TCE/AC) CONCURSO PÚBLICO PARA O PROVIMENTO DE VAGA E PARA A FORMAÇÃO DE CADASTRO DE RES - UnB",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSHFfalh1TDlSOHBqdGJaM1d3WTRjM1JGcnEzall5eWJBWTNUUFVmWFR4SmFUU3A4YkIzcm1tNHNvVW15LUNQSEZaN2VsRFhEQ3lQbEJkT1pDWjdLYzZIZUFmemJLblE4Z21RSzF0c05RYVZ6bExPZmcwY0dodWlLMGVYTVNkclJkLUZNX3FEY1FULXBCMEJvYTg5MXdjNUNvLXNOSy02UVVaWkE1NUNWMjJPdlRRTlpfTUZtUWZDcmU0SlE?oc=5",
-      "published": "2026-12-03",
-      "source": "https://cdn.cebraspe.org.br"
-    },
-    {
-      "id": "lead-e668ce8bd2125dd2",
-      "title": "TRIBUNAL DE CONTAS DO ESTADO DO ACRE (TCE/AC) CONCURSO PÚBLICO PARA O PROVIMENTO DE VAGA E PARA A FORMAÇÃO DE CADASTRO DE RES - UnB",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOckZXSHVtdnpYNUltd3RwUjRwQ2VrdlB0VnliY1FKZk5PWFpneXpsVUUxMXdKT3VCVjluZnJPLTVZV3lEbVhBa19uWXBrcGhqSU5UZl83Q0hlRExOSTVHM045NURGcENOYzJZQ1ZucmFEV1lscXUtNnBfajlzVWZXdzg5WlEtNExBQUNvTTFub2Q4N0dmdzVLY2tsZ05uaDNlak9HNTNzSEVucmxtOGpfUE00ZmNycjFEVmJWdE94TVZDZWs?oc=5",
-      "published": "2026-12-03",
-      "source": "https://cdn.cebraspe.org.br"
-    },
-    {
-      "id": "lead-d75b1b26741b15e7",
-      "title": "Confira as próximas etapas do concurso público para contratação de 5.000 professores no estado de SP - agenciasp.sp.gov.br",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTW9FTWdKSWhYMVNVU0dHU0dHU1pzdUwtSDgydFhIQmpxdXVzdmlNWmwtMHlNU3pHSU1mM2pZbDFoYVNiMjhIdnZEbWw1dGZpTk01RzNFOFFhajJJMkkydXFnYmkwc2xKc0RURmx3bGxYVUtoU2lGTFplVVJxSWRsS0xOYzg5bnpnMlVGd3huUGpENldEYmlxQ3ZLdVhWZElNZ3J5aTVoNklHVjVHWmdpVHVtcWhJNFlyYmNINlVwNjl5TThXNGphTlotaGtXY0dnOFhDQlkteV91XzIw?oc=5",
-      "published": "2026-12-03",
-      "source": "https://www.agenciasp.sp.gov.br"
-    },
-    {
-      "id": "lead-0a70f21c58ed5bd5",
-      "title": "Locais de prova do concurso da Educação já estão disponíveis - Prefeitura de Porto Velho",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tTlpmQUl3OEJTUFZJZnN0cnd3MmVoZVpqby1oRHRsdHY0RDRqdXUtOWo5REZ2UUxTdTZ1OUpZeGVQNjQ4dWNNRFAzVFhnUm9KT0V1bWVPZVI3bHc?oc=5",
-      "published": "2026-12-03",
-      "source": "https://www.portovelho.ro.gov.br"
+      "source": "https://www.pc.rs.gov.br"
     }
   ]
 }
