@@ -1,11 +1,23 @@
 {
-  "generatedAt": "2026-12-07T22:59:57.069Z",
+  "generatedAt": "2026-12-08T21:26:53.006Z",
   "status": "ok",
   "provider": "Google Notícias RSS (índice intermediário; não API oficial do Correio)",
   "coverage": "Apenas manchetes indexadas. Não há confirmação de inscrição aberta ou cobertura completa.",
   "feedsConsulted": 3,
   "feedsSucceeded": 3,
   "records": [
+    {
+      "id": "auto-906b4fd4f4ff8ca56560",
+      "title": "Procuradoria-Geral do DF abre inscrições para estágio",
+      "type": "Estágio",
+      "source": "Correio Braziliense",
+      "location": "Não informada",
+      "published": "2026-12-08",
+      "deadline": "",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVzdBVUUtN0d1V2ljdVJjbGJKNWdwRGdzNkdFd1BKNkNtQVVHbVBDWXN5VDU4d04xY19yYTd6WlVJSmduX3lQSmJRQkswWFpfNTI3Z2xaOEhrN0MwVmFJaFNrZm0zSzRyaEswZDJ6V2tJem9rOTZETW52LXMzQ1lrZkZuSHZERFRuTldYV3E5UFoyRjlxT2hwZkxibWJkZFh2Mzh3dmJJbUpVUzBEQ1hmQkplT0xxRkdQRy1FakNvNko5Rm94eGV6Z3ZKN05DZTFpNW05TFd1NEpHMkp1?oc=5",
+      "description": "Referência encontrada no Google Notícias. Consulte a publicação e confirme prazos e disponibilidade.",
+      "origin": "automatico"
+    },
     {
       "id": "auto-3eaa2506fe68edbf19c5",
       "title": "953 vagas de estágio e aprendiz estão abertas",
@@ -231,30 +243,6 @@
       "published": "2026-11-26",
       "deadline": "",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZ3Z6NHBDQTdUSGR4UXpCeG5zVFhrazl6ZkZoaV85YU93VUFkdl9YMEJDbHlMenRrSUFnR2FvcUp2VWRyTk96RnRqUEJYMzliWk9PcWdONHVvSHdiNjVwMHNwYlJZemNDWlNVeHM0RkVFNkpJbDFnY25FNkNELTdib01OcjE4VlBoVGp5VUlkZTc3c190WXFYSDBtSmhlLTRTcU9HVnE2d2Y3ZG8tVUdSM0o0ajBwOXRmdTMzb2FrTDJIcWVHdjJHeUV6OG1jenFZRUdSa2ZR?oc=5",
-      "description": "Referência encontrada no Google Notícias. Consulte a publicação e confirme prazos e disponibilidade.",
-      "origin": "automatico"
-    },
-    {
-      "id": "auto-1af0f0998e53870d16f0",
-      "title": "Agências do trabalhador oferecem 555 vagas de emprego nesta terça-feira",
-      "type": "Emprego",
-      "source": "Correio Braziliense",
-      "location": "Não informada",
-      "published": "2026-11-24",
-      "deadline": "",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPS0RZb2FUZjlSVlFxYzBqNFZiSGFwYnBGOFBkOHN4cmRkNHdFRF9kamhmNEJIbmxvb2ltejRWaUI4MFZDOFZVZFR0eXVGbHh2UnBUNS1hUGRCbkNWUVo3YzFpT3J6MXl5bEhrajA2SFpXaFFqT2RkcXRjTnFhREJOQk1qV0pYV1AyYjVZNFNQUGpTRnh3Tm5PZi04QzdUZ0lOYUxSbVRzU1l2M3p5SUVoMldYaGdEYi1KcUdkbkdUbUlLMmQ2dGdUOTRGOVNyS0dpRlpJb1FyNk7SAd4BQVVfeXFMT19lTzgzQ3U1Z3B4c2xSZnphNHZfVU12Wmk1QnMyN09xUEE3dUZPWTU1T0huU0l3RFhYRmlSdVRDNmo1aHRyQzFsbTdJdHdjN2hrRlh4UjktVVRzTENRNm5rbDlocWZESWIweXo1blJoWDhieE94TXZZUjRtZDJKakVaRWRRdUxqYTBLM19Ra1NVclJOYmZ0eEJBNFFxb3g4dDR6VDFUc2JIam1hbGlzY0NCMElNekJvQ1d5M0ZmX2M1eE5uWGNuOGd5bVB2V0JGVGdiOFp3dTFBSkhWdFRB?oc=5",
-      "description": "Referência encontrada no Google Notícias. Consulte a publicação e confirme prazos e disponibilidade.",
-      "origin": "automatico"
-    },
-    {
-      "id": "auto-1dc98cb22288b3a5d265",
-      "title": "IBGE tem 23 vagas de recenseador no DF; inscrições vão até quarta (25)",
-      "type": "Emprego",
-      "source": "Correio Braziliense",
-      "location": "Não informada",
-      "published": "2026-11-24",
-      "deadline": "",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZTJVQ05WQTg3bkNQeXd6OGc4X1FhM1ZsWlFzVG1hTS1EY1NpanBoUTFFVWdfQWhwQmJMcmxTeFRfZzhqX3c5dmJPR3NlZjQ5eDlmVVlGWkVjLUUtVkdJMk00amZSbV9IaVV0UVBVVjUxeFhaYlgtNkUyaWRBX3JuMVZtRjB0UUV2NW04UXRzNmJGakpyLUlYZTBoMkZPMnJDVFFWellWYkh1dXRCU3FsaFNodlhGa3lsc3lFQTUzRk5sQlM2NWZOSTNUeHdyc2F0YkxsS05iekxfdEpsWUUyNGpR?oc=5",
       "description": "Referência encontrada no Google Notícias. Consulte a publicação e confirme prazos e disponibilidade.",
       "origin": "automatico"
     }

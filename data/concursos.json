@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "verifiedAt": "2026-10-15",
-  "generatedAt": "2026-12-07T22:59:57.650Z",
+  "generatedAt": "2026-12-08T21:26:53.745Z",
   "status": "curated_schedule",
   "discoveryStatus": "ok",
   "curationNote": "Registros selecionados manualmente a partir de páginas e editais da banca Cebraspe, consultados em 15/10/2026. Alterações posteriores exigem nova verificação.",
@@ -85,6 +85,20 @@
   ],
   "leads": [
     {
+      "id": "lead-87954d8385607cd4",
+      "title": "Inscrições para concurso público do IMA continuam abertas até 14 de dezembro - noticias.sc.gov.br",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU3R5bXVHakFwaHFDWGhicHE3Yk14cjd1UEpNc0dLZkxtNkNOUXpEZm9rS1dFbHBsOFJWN1NhcTNza2dIUWFqci1lWTBlOUdKWUxKRjVXT0JKeXVxOG5ybkVaUGtlbzBRREwxVDRrZ3I0MUoxQmpqeF9IVl9PNlRFQVE1NHdzMjFEX0lIX3lkM1FjblVnaEhkbHJSNk1yMEtzTjJHWVlhcw?oc=5",
+      "published": "2026-12-08",
+      "source": "https://noticias.sc.gov.br"
+    },
+    {
+      "id": "lead-f75c0c03b3f6988b",
+      "title": "Edital de Concurso Público nº 417/2026 - Abertura das Inscrições - Vera Cruz / RS",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBaU1hFV0FJdXBfOGZOSFQ3azh1Y3NuWWptcnRWMjhvNnp6MGpycklVYlJoZWdBYnlQZUxIRGRjVEVxUk1yVVFfUWk1V1dQZEFSTkVfS2g2Rk1zbDZGVk51RFA3bVJDQQ?oc=5",
+      "published": "2026-12-08",
+      "source": "https://www.veracruz.rs.gov.br"
+    },
+    {
       "id": "lead-113a25b9297e31bc",
       "title": "CONTROLADORIA-GERAL DA UNIÃO (CGU) CONCURSO PÚBLICO PARA O PROVIMENTO DE VAGAS E A FORMAÇÃO DE CADASTRO DE RESERVA EM CARGOS - UnB",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQblVpck5ZVTRIYkJod0FoNW1VVE1HdFpUYWQ0THFKSjhJS1VLR3JqY2Q0VEFrNXJzRnZpM0VDTGV5aE5uMDNoRDNBNC1nZDlCQUFlZFdHS3E5Wk1SckIxdmIxNXM4YS04WWN3UjNyYlZNZGxMV053NzJQSjF5MzRlNzhNbXB6RDN2MTNMbFAxallRR0xPQmVIMUVNNGlYc040QVNfZE5xbmdRT2lUZ1gyeS1OanNjY0p0UndqRldQemlGSVRkbUE?oc=5",
@@ -92,25 +106,25 @@
       "source": "https://cdn.cebraspe.org.br"
     },
     {
+      "id": "lead-69eb7b393f28c131",
+      "title": "Osasco abre concurso público para 107 vagas em diversos cargos - Prefeitura de Osasco",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTTcyVFRFY01mODRsZ1JUR05FLW9lZElTRnFMb25IQ1REQkFpdlRLeXluYkNfNjJ0NzRrUVZYQXZLZk5MOV9QWXlQOV9QanJUVEtRZXEyd1hxYnRxdTQ4YS1WM2ExWFNLVFd5bmpJNGdIR1RLOXdlUTN2OE1KdG1KMFpZSDhtWDJmcFRObG5hUGd2QQ?oc=5",
+      "published": "2026-12-07",
+      "source": "https://osasco.sp.gov.br"
+    },
+    {
+      "id": "lead-7dc88e288b6a0782",
+      "title": "Concursos e Outros Processos - Prefeitura Municipal de Pedra Dourada - MG",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcUpqaV9sd2lBM1hFQzhmTTVaYWt4ZVFuUGhHUFNublM3b3dZWF8yb2MtUVFicFp2UE4xeGVHTHRfeWVraDlXNWtCS0VWLTVCQ0hXdVFaN2FoZXlvTWtJM2xid1lLSG02LWJnV25xSmZBTjY0T19BSEgtNklLaFJlejBYWExFeWFxNm4wQXpSaFl2UVJkSWdtX21CVldQRFJpcWlYNURLT243aVpueW5NMXlzZTM?oc=5",
+      "published": "2026-12-07",
+      "source": "https://www.pedradourada.mg.gov.br"
+    },
+    {
       "id": "lead-4afa7e530bb811cb",
       "title": "Primeiro dia do concurso da Prefeitura de Curitiba leva 12,8 mil candidatos aos locais de prova - Prefeitura de Curitiba",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRWg0OXBBeklBdThLZlQ3TWpoQ1hkMjdLOWVEaFhyWUZqbVY4a2FUUlpyU3VMMnhRa0puME4zYnpwQkh1NV9kM0tKY0xfMGsyZ1hieFlnT1cwUEEyRVIwZWxzbFZuSEdKRGFfLU1VSEtlTFcwcjRZOWhjLXE4RC03UVdkbWNobTNrVHVNYTgzVENVdF9nN2poMjAxUGFKS283M2ZGX0pfTGVZckhXSnJoTTZlT0RVaEU1a3V0R1VnREh2elVlWmFCUWNCdms2REF6VjRDMEFHMA?oc=5",
       "published": "2026-12-07",
       "source": "https://www.curitiba.pr.gov.br"
-    },
-    {
-      "id": "lead-406c2d0de3433d4d",
-      "title": "Concurso Público 02/2025 PMC/CAMARA - Convcação para nomeação/posse (CAMARA MUNICIPAL DE CATALÃO) - Prefeitura Municipal de Catalão",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRHNWTGcyVkpOeDY0aDQxdHZ6U1VfZmJzZ0FMSzg1VVNlU3hxYjducG91Smw4d1h6OFY4NFhnM2Z5MW5fWk5NdnpKU3gtMlpib0Voa3d6aExkYkVnaGRIdmRrZW1lZ0haRThNZHJDZ1VhM1FGRHZ1QWZyaXlqVm42dE5neVUtTmZYSTlNUGQxMDhFemJ1LUw0dmI5Ync4cnhGU0V1WnJmQ29mdHBWNFViVUhuLWN1Z1RBYk1DMWM0MklHVkVLVWYybFEyMTdtcW9zYTIxcDZR?oc=5",
-      "published": "2026-12-07",
-      "source": "https://www.catalao.go.gov.br"
-    },
-    {
-      "id": "lead-4c103ffecef2a257",
-      "title": "1 EDITAL DE DIVULGAÇÃO DOS RECURSOS DAS SOLICITAÇÕES DE ISENÇÃO CONCURSO PÚBLICO - 003/2026 O Município da Estância Bal - Município de Praia Grande",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GUU5Da1FGSnZCa19MdmtWM0V1azMwZFB5Y3lHQTZtTXBVOWFyRkNjY2JXaGVLNE95eG9WQ0FpMFhFSG9hV3BvbTFXcEJBSFFqRHR4WUxUb3V4WkNhRXR6S2ZNZTczNWhtSy1mZg?oc=5",
-      "published": "2026-12-07",
-      "source": "https://www.praiagrande.sp.gov.br"
     },
     {
       "id": "lead-c2c532e5a9820d6a",
@@ -127,11 +141,39 @@
       "source": "https://saofranciscodegoias.go.gov.br"
     },
     {
+      "id": "lead-406c2d0de3433d4d",
+      "title": "Concurso Público 02/2025 PMC/CAMARA - Convcação para nomeação/posse (CAMARA MUNICIPAL DE CATALÃO) - Prefeitura Municipal de Catalão",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRHNWTGcyVkpOeDY0aDQxdHZ6U1VfZmJzZ0FMSzg1VVNlU3hxYjducG91Smw4d1h6OFY4NFhnM2Z5MW5fWk5NdnpKU3gtMlpib0Voa3d6aExkYkVnaGRIdmRrZW1lZ0haRThNZHJDZ1VhM1FGRHZ1QWZyaXlqVm42dE5neVUtTmZYSTlNUGQxMDhFemJ1LUw0dmI5Ync4cnhGU0V1WnJmQ29mdHBWNFViVUhuLWN1Z1RBYk1DMWM0MklHVkVLVWYybFEyMTdtcW9zYTIxcDZR?oc=5",
+      "published": "2026-12-07",
+      "source": "https://www.catalao.go.gov.br"
+    },
+    {
+      "id": "lead-4c103ffecef2a257",
+      "title": "1 EDITAL DE DIVULGAÇÃO DOS RECURSOS DAS SOLICITAÇÕES DE ISENÇÃO CONCURSO PÚBLICO - 003/2026 O Município da Estância Bal - Município de Praia Grande",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GUU5Da1FGSnZCa19MdmtWM0V1azMwZFB5Y3lHQTZtTXBVOWFyRkNjY2JXaGVLNE95eG9WQ0FpMFhFSG9hV3BvbTFXcEJBSFFqRHR4WUxUb3V4WkNhRXR6S2ZNZTczNWhtSy1mZg?oc=5",
+      "published": "2026-12-07",
+      "source": "https://www.praiagrande.sp.gov.br"
+    },
+    {
+      "id": "lead-164e06c28770e326",
+      "title": "SECRETARIA DE ESTADO DA ADMINISTRAÇÃO DO MARANHÃO (SEAD/MA) POLÍCIA CIVIL DO MARANHÃO (PCMA) CONCURSO PÚBLICO PARA O PROVI - UnB",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSGJ6cWVCdzl4S1BNTWJydGR5c2hfVkV4VS1ibjdEYThKWk9IQkExWnJxa3ZUZXhnemdKZF9NSldmMFFyc0ZzYkItYVhSeVJzNERQS0N0Z3IzM0ppYWM0R01YTlFZSWc1X3VOekNHZU5fNGRIOFlwYzlsR3F5aVVYMnJLVjNxWl9IbktvZWlzR3ZkeHczcXY3cnQ1YlU3RXgyMGhnTmNLeGNhSkc2bWxTQzU4VTV0MXBBdzY0RGNvYkFPdmNVaF9ZSlVuM05wR1ZhLWUw?oc=5",
+      "published": "2026-12-06",
+      "source": "https://cdn.cebraspe.org.br"
+    },
+    {
       "id": "lead-48bb1ce641408a2e",
       "title": "Prefeitura de Manaus realiza aplicação das provas do concurso público da Manausprev com mais de 18 mil inscritos - Prefeitura de Manaus",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTmdkN05pUmdrRVU5RjJFTkhPaGtDME10bWhvZVp0eHJSWkhlUmxrUGVJbzZHWDlPR1dJMlNZbmg1NTVhU2pRWGxkZ3kwd1NaR3QyT1l5bnFVeW1nUUtoWGtRME9MZ3RSdU5GbEt4Wk9pU0tvbHRQcXBvbE9TUkpfeUUtSQ?oc=5",
       "published": "2026-12-06",
       "source": "https://www.manaus.am.gov.br"
+    },
+    {
+      "id": "lead-c23da97cb6807346",
+      "title": "Após quase uma década, Prefeitura realiza concurso público na Educação - Prefeitura de Porto Velho",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jSDV0YlJuSkUwMmVNRTdnQ3BfNUNGZnl4X3Zoczh5NDMyYnhzOXlMZEVZQTJQLWpoVjQ0MExEYTRlOTItaHh0ckV3Z1c3d2thSVFvQ3RrU1Q1TG81RFZQMQ?oc=5",
+      "published": "2026-12-06",
+      "source": "https://agencia.portovelho.ro.gov.br"
     },
     {
       "id": "lead-b0f9e41f772269bb",
@@ -153,48 +195,6 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZEVWclBITzhxX2RKRkdyTFRBeTFNdW5Ka2tCbGo3QnFqc1FPMl9hQUI1NnBtcGJYOEhxcndDck5CVjg0SDg2NGtOZDF2MWR4Rk5zNTk4N0dTckRBbUNpR2FxME55VFdPbE9HTGVja2x3cENKVnIwVVlEQUlQWmZIa2prTDJlaGlIUVpjUWhfWS1SLWNuU0FweVhUUEt3NGUwUkNhR0ZtVmtQUHpBa09oMw?oc=5",
       "published": "2026-12-05",
       "source": "https://dom.santaluzia.mg.gov.br"
-    },
-    {
-      "id": "lead-c6fd80b7924e3c43",
-      "title": "TRIBUNAL DE CONTAS DO ESTADO DO MARANHÃO (TCE/MA) CONCURSO PÚBLICO PARA O PROVIMENTO DE VAGAS EM CARGOS DE NÍVEL SUPERIOR E D - UnB",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSFh6a2RPUExpWlY2X0xzQzI2eDJiQnB1LXVqcXZGYUltZVlMODNOaGpRZjNEbWZ0c1F1RllpZ1QxY3U4bTZSSi1zTFhBR0xHdks5dl9DQzdWamtXelBIYTNtLXFFcEtyczhsbk5CWXVRel9GZV92YWltakRUSzRYNG0tLUwzZVlmZmpyVUZ4UDloWks4TXp0cHp4b1U4T21DMjhDeWhRNWdwNVZNV3dOVGczZjVPaWx4LUdIT3ZmWkVWV28?oc=5",
-      "published": "2026-12-04",
-      "source": "https://cdn.cebraspe.org.br"
-    },
-    {
-      "id": "lead-131ac4d1f3135624",
-      "title": "CONTROLADORIA-GERAL DA UNIÃO (CGU) CONCURSO PÚBLICO PARA O PROVIMENTO DE VAGAS E A FORMAÇÃO DE CADASTRO DE RESERVA EM CARGOS - UnB",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPekVuZXVVeWtHektKU0hpTTQzNy1wSk5fUzd0c29PLWlmc1Zsa0xQRFQ2RDA3cUdNenVrX1o3cGR0aTBaNHpRVjhWSDU2OU41dGNuVGZSU1hSR05MZE1OYjR0MmYzc2piS0hGMkN2R2ZYMllkMVNzVk5Fd1VfcnJnQ2ZBOHphcEdyaVRnaEJTZ1hZUGhBNWFQRTFNZlhodVJNQ3hJNnQ0X2Z4UjliNW1YcnZtX1R3S3B0SFpQQlN4YVQ1TXFEREE?oc=5",
-      "published": "2026-12-04",
-      "source": "https://cdn.cebraspe.org.br"
-    },
-    {
-      "id": "lead-ce34af9c5bd5ce62",
-      "title": "Prefeito Renato Junior autoriza novo concurso público do Implurb e retoma oferta de vagas após 15 anos - Prefeitura de Manaus",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONWpHY2tYNnBiai0teXVmbU84MThxblhRZnh1VVVDN1NaZkw2bkN4OHg0SlJUY0NHNTJzQ2xPTWpzRnZuZXNFb0lmemREeHctd3NNc002V3FYNjI5eC1JYTRIWUtpVHBrVDV4SmNGWmppSTFiN0M4dmNBcEtxOWhvVkt5QnA1dw?oc=5",
-      "published": "2026-12-04",
-      "source": "https://www.manaus.am.gov.br"
-    },
-    {
-      "id": "lead-3a9a4ffb40bccfd3",
-      "title": "Prefeitura de Santa Luzia lança concurso público com 168 vagas para novos servidores e abre inscrições em 8 de dezembro - santaluzia.pb.gov.br",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBxLS1VNWlQbFFxVnFmZFZPZmlUNG9XVlpSeHdPaTF3MWE3Z0YybWR3eGdTbUZyY0k5WTBtRWRSMFNzaHhQaUdmNWptZHJjQVdLb1BGMEFDZnFxWEVCbzFKanlxQXpZMFRHU0NYbU04YjdQd3dtN3Nz?oc=5",
-      "published": "2026-12-04",
-      "source": "https://santaluzia.pb.gov.br"
-    },
-    {
-      "id": "lead-6e02332d113800f1",
-      "title": "Concurso da Manausprev reúne 18,9 mil candidatos para provas neste domingo - Prefeitura de Manaus",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTTlwTk5LMlVEa1NUNTcxNld0bkMtc2lVWS1IcUpGNlEwbXVJZ2J1V1VFdTlINEpueTNIdUJzWHJwQWRCTnR4NjU4RUhVNzRfTTRjSm11VTIzY1FpXy1XZEhheEhHZFYxS1FjajBoeFpPZUF6VU51YjR1WTRoQjFyT3pfRjdyYTVhTGtaRlhjV2lwQnM?oc=5",
-      "published": "2026-12-04",
-      "source": "https://www.manaus.am.gov.br"
-    },
-    {
-      "id": "lead-77aa9b332445785e",
-      "title": "Concurso Público para Escrivão e Inspetor de Polícia (2025) - Polícia Civil RS",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43SFlOMjNIR2I2RWJObENDYVBxdVlhRGFLZUFNS1BUdG1GTkF5NGw4cEFDWU1UeGRDRzNCZEZzUlYtWVhYdmFyMEZOMXlxVGtWdWU4Unc5MG92VjItd21YZ1JBRE8zZG02WGUwcUw1WDNndXVEdmtCaVI5OA?oc=5",
-      "published": "2026-12-04",
-      "source": "https://www.pc.rs.gov.br"
     }
   ]
 }
